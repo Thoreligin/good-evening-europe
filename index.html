@@ -48,7 +48,7 @@ fieldset{border:0;padding:0;margin:0;display:grid;gap:8px}legend{padding:0 0 8px
 .mini .year{font-size:28px;color:var(--pink)}.mini b{display:block;line-height:1.25}
 .mini:has(.hear){grid-template-columns:82px 1fr 48px}.hear{padding:0;width:48px;height:48px;border-radius:50%}.mini .hear{background:var(--mag)}.mini .hear[aria-pressed=true]{background:var(--sky);color:var(--bg)}
 .code{font-size:44px;font-weight:800;letter-spacing:.18em;margin-right:-.18em;color:var(--sky)}.qr{width:min(230px,70%);margin:auto;border-radius:12px;display:block}.who{background:var(--deep);border:1px solid var(--line);border-radius:12px;padding:6px 8px 6px 14px;min-height:50px}.who button{background:#0f0b30}.ask .main{margin-bottom:10px}.main.alt{background:linear-gradient(100deg,#96308a,#b92d85);color:#fff}.res button:disabled{opacity:1}#net{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:var(--mag);border-radius:12px;padding:12px 14px;font-weight:600;text-align:center}
-.bar{height:6px;border-radius:3px;background:#0f0b30;overflow:hidden;margin:10px 0}.bar i{display:block;height:100%;background:var(--pink);transform-origin:left;animation:bar linear forwards}@keyframes bar{to{transform:scaleX(0)}}.brl{text-align:center;font-weight:800;color:var(--pink)}.go{background:linear-gradient(100deg,#ec6fcb,#ffb0e6 50%,#ec6fcb);color:var(--bg);border:0;font-weight:800;min-height:50px}.ask.brill{background:#4a1c5cf0;border-color:var(--pink)}.ask.brill>b{color:#ffb0e6}.brill p{margin:6px 0}.brill .row{margin-top:8px}
+.bar{height:6px;border-radius:3px;background:#0f0b30;overflow:hidden;margin:10px 0}.bar i{display:block;height:100%;background:var(--pink);transform-origin:left;animation:bar linear forwards}@keyframes bar{to{transform:scaleX(0)}}.spk{display:grid;gap:8px}.spk button[data-a=spk]{background:none}.brl{text-align:center;font-weight:800;color:var(--pink)}.go{background:linear-gradient(100deg,#ec6fcb,#ffb0e6 50%,#ec6fcb);color:var(--bg);border:0;font-weight:800;min-height:50px}.ask.brill{background:#4a1c5cf0;border-color:var(--pink)}.ask.brill>b{color:#ffb0e6}.brill p{margin:6px 0}.brill .row{margin-top:8px}
 .mini.new{outline:4px solid var(--sky)}
 .ans{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}.ans label{font-weight:600;font-size:14px;display:grid;gap:4px}.ans label:nth-child(n+3){grid-column:1/-1}.ans input{background:var(--bg)}#left{text-align:center}.res{display:grid;gap:6px}.res button{justify-content:space-between;text-align:left;gap:12px}.res b{display:block;font-weight:800;overflow-wrap:anywhere}.res span+span{flex:none}
 .ask{background:#223e65ee;border:1px solid #4f8fae;border-radius:14px;padding:14px 16px}.ask>b{color:var(--sky);font-size:18px}.ask ul{margin:6px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:4px 16px}.ask li::before{content:'?  ';font-weight:800}.sum{font-size:20px;text-align:center}#msg:empty{display:none}.step{text-align:left;display:grid;gap:8px}.step .btn{flex:1 1 auto}
@@ -1938,7 +1938,7 @@ const score4=(c,t)=>{const raw=String(t.name||''),n=norm(raw),short=norm(raw.rep
 
 // ---------- Spotify ----------
 const HOME=location.origin+location.pathname.replace(/index\.html$/,''),SCOPE='user-modify-playback-state user-read-playback-state streaming user-read-email user-read-private';
-let tok=store('tok'),sdk=null,sdkId=null,note='',busy=false,playing=false;
+let sdkBad=false,spk=null,tok=store('tok'),sdk=null,sdkId=null,note='',busy=false,playing=false;
 const b64=b=>btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
 const fail=(code,m)=>Object.assign(new Error(m||code),{code});
 const askToken=async o=>{const q=await fetch('https://accounts.spotify.com/api/token',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({client_id:store('cid'),...o})});
@@ -1957,7 +1957,7 @@ const api=async(path,o={},again)=>{let q;const a=await token();try{q=await fetch
   const x=await q.text();let d=null;try{d=JSON.parse(x)}catch{}
   if(q.ok)return d;const why=d?.error?.reason||'',msg=d?.error?.message||x;
   throw fail(q.status==429?'slow':q.status==404?'device':q.status==403?(/premium/i.test(why+msg)?'premium':'denied'):q.status==401?'login':'http'+q.status,msg)};
-const MSG={login:'Anslut Spotify igen från startsidan.',net:'Ingen kontakt med Spotify. Kontrollera internet och försök igen.',slow:'Spotify ber oss vänta. Försök igen om en halv minut.',premium:'Kontot saknar Spotify Premium, och då går det inte att starta låtar härifrån.',denied:'Spotify nekade. Lägg till kontots e-post under User Management i er Spotify-app.',device:'Hittar ingen spelare. Öppna Spotify, starta vilken låt som helst och kom tillbaka hit. Tryck sedan på Spela låt igen.',none:'Hittade ingen låt på Spotify. Försök igen.'};
+const MSG={tyst:'Webbläsaren kan inte spela just nu. Öppna Spotify-appen på datorn eller telefonen, starta vilken låt som helst och tryck på Spela låt igen.',login:'Anslut Spotify igen från startsidan.',net:'Ingen kontakt med Spotify. Kontrollera internet och försök igen.',slow:'Spotify ber oss vänta. Försök igen om en halv minut.',premium:'Kontot saknar Spotify Premium, och då går det inte att starta låtar härifrån.',denied:'Spotify nekade. Lägg till kontots e-post under User Management i er Spotify-app.',device:'Hittar ingen spelare. Öppna Spotify, starta vilken låt som helst och kom tillbaka hit. Tryck sedan på Spela låt igen.',none:'Hittade ingen låt på Spotify. Försök igen.'};
 const uris=store('uris2')||{};
 const uriFor=async c=>{if(PIN[c.id]&&uris[c.id]!==null&&uris[c.id]!=PIN[c.id]){uris[c.id]=PIN[c.id];store('uris2',uris)}if(uris[c.id]!==undefined)return uris[c.id];
   const a=c.a.split(/ & |, | feat\.? /)[0],s=c.s.replace(/ \(.*/,'')||c.s;let best=null,top=0;
@@ -1965,14 +1965,26 @@ const uriFor=async c=>{if(PIN[c.id]&&uris[c.id]!==null&&uris[c.id]!=PIN[c.id]){u
     const d=await api('/search?'+new URLSearchParams({type:'track',limit:10,q}));
     for(const t of d?.tracks?.items||[]){const v=t?score4(c,t):0;if(v>top){top=v;best=t.uri}}if(top>=.9)break}
   uris[c.id]=best;store('uris2',uris);return best};
-const device=async()=>{if(host()&&sdk){for(let i=0;i<30&&!sdkId;i++)await new Promise(f=>setTimeout(f,200));if(sdkId)return sdkId}
-  const d=((await api('/me/player/devices'))?.devices||[]).filter(x=>x.id&&!x.is_restricted),w=store('dev');
-  const x=d.find(x=>x.id==w)||d.find(x=>x.is_active)||d.find(x=>x.id==sdkId)||d[0];if(x)return x.id;if(sdkId)return sdkId;throw fail('device')};
+const device=async()=>{const w=store('dev');if(w=='WEB'&&sdkId)return sdkId;if(host()&&sdk&&!sdkBad&&!w){if(!sdkId&&sdk.connect)sdk.connect();for(let i=0;i<30&&!sdkId&&!sdkBad;i++)await new Promise(f=>setTimeout(f,200));if(sdkId)return sdkId}
+  const d=((await api('/me/player/devices'))?.devices||[]).filter(x=>x.id&&!x.is_restricted);
+  const x=d.find(x=>x.id==w)||d.find(x=>x.is_active&&!(sdkBad&&x.id==sdkId))||d.find(x=>x.id!=sdkId||!sdkBad)||d[0];if(x)return x.id;if(sdkId)return sdkId;throw fail('device')};
+// Startar låten och kontrollerar att webbläsaren faktiskt spelar, annars provas en annan enhet
+const heardIt=async()=>{if(!sdk?.getCurrentState)return true;for(let i=0;i<14;i++){await new Promise(f=>setTimeout(f,350));const s=await sdk.getCurrentState().catch(()=>null);if(s&&!s.paused)return true;if(sdkBad)return false;if(i==5)sdk.resume?.().catch(()=>{})}return false};
+const nap=ms=>new Promise(f=>setTimeout(f,ms)),song1=(id,u)=>put('play',id,{uris:[u],position_ms:0});
+// Webbläsarens spelare: väck den hos Spotify och försök igen om den inte hittas
+const inWeb=async u=>{for(let n=0;n<4;n++){try{await song1(sdkId,u);return await heardIt()}catch(e){if(e.code!='device')throw e;
+  if(n==1){try{sdk.disconnect?.();sdkId=null;await sdk.connect()}catch{}for(let i=0;i<25&&!sdkId;i++)await nap(200);if(!sdkId)return false}
+  else await api('/me/player',{method:'PUT',body:JSON.stringify({device_ids:[sdkId],play:false})}).catch(()=>{});await nap(900)}}return false};
+const begin1=async(id,u)=>{const web=id==sdkId;if(web){if(await inWeb(u))return;sdkBad=true}else try{return await song1(id,u)}catch(e){if(e.code!='device')throw e}
+  const d=((await api('/me/player/devices'))?.devices||[]).filter(x=>x.id&&!x.is_restricted&&x.id!=sdkId&&x.id!=id).sort((a,b)=>b.is_active-a.is_active);
+  for(const x of d)try{return await song1(x.id,u)}catch(e){if(e.code!='device')throw e}
+  if(!web&&sdkId&&!sdkBad&&await inWeb(u))return;throw fail(web?'tyst':'device')};
+document.addEventListener('click',()=>{try{sdk?.activateElement?.()}catch{}},true);
 const put=(p,id,body)=>api('/me/player/'+p+(id?'?device_id='+encodeURIComponent(id):''),{method:'PUT',...(body?{body:JSON.stringify(body)}:{})});
 const run=async f=>{if(busy)return;busy=true;note='';render();try{await f()}catch(e){note=MSG[e.code]||`Något gick fel (${e.code||e.message}). Försök igen.`}busy=false;render()};
 const hush=()=>{if(playing){playing=false;put('pause').catch(()=>{})}};
 const startSdk=()=>{if(sdk||!tok||/iPhone|iPad|Android/i.test(navigator.userAgent))return;sdk=1;
-  window.onSpotifyWebPlaybackSDKReady=()=>{sdk=new Spotify.Player({name:'Good evening Europe',volume:.8,enableMediaSession:false,getOAuthToken:f=>token().then(f).catch(()=>{})});sdk.addListener('ready',e=>{sdkId=e.device_id;if(host()&&S.ph=='lobby')render()});sdk.addListener('not_ready',()=>{sdkId=null});sdk.connect()};
+  window.onSpotifyWebPlaybackSDKReady=()=>{sdk=new Spotify.Player({name:'Good evening Europe',volume:.8,enableMediaSession:false,getOAuthToken:f=>token().then(f).catch(()=>{})});sdk.addListener('ready',e=>{sdkId=e.device_id;if(host()&&S.ph=='lobby')render()});sdk.addListener('autoplay_failed',()=>{sdkBad=true});for(const k of['initialization_error','authentication_error','account_error'])sdk.addListener(k,()=>{sdkBad=true;sdkId=null});sdk.addListener('not_ready',()=>{sdkId=null});sdk.connect()};
   const x=document.createElement('script');x.src='https://sdk.scdn.co/spotify-player.js';document.body.append(x)};
 // Valda årsgrupper; tom lista betyder alla år
 const eras=()=>[].concat(S.era).filter(k=>ERA[k]);
@@ -2144,6 +2156,7 @@ const brill=()=>{if(easy()||!S.on||busy)return '';const a=draft(),w=S.br,n=w&&es
   if(ui.choose)return `<div class="ask brill"><b>Vem vill briljera?</b><div class="row">${S.pl.map((p,i)=>i==S.turn?'':`<button data-a="brill" data-v="${i}">${esc(p.n)}</button>`).join('')}</div></div>`;
   return `<button class="go" data-a="brill" ${sent?'disabled':''}>✦ Briljera</button>`};
 const brilled=()=>{const w=S.br;if(!w?.done)return '';const n=esc(S.pl[w.i].n),T=esc(S.pl[S.turn].n);return `<fieldset><legend>✦ ${n} briljerade${bCtl()?'. Tryck på ett svar för att ändra':''}</legend><div class="res">${bRows().map(([i,x])=>{const k=w.ok.includes(i),v=bVal(i);return `<button data-a="brt" data-v="${i}" ${bCtl()&&!sent?'':'disabled'} aria-pressed="${k}"><span>${x}<b>${esc(wrote(w.ans,i))}</b></span><span>${v>0?'✓ ½ p':k?'✓ 0 p, '+T+' hade också rätt':'✗ −1 p'}</span></button>`}).join('')}</div><p class="sum">${n} får <b>${up(w.pts)}</b></p></fieldset>`};
+const speakers=()=>!spk?`<button data-a="spk" ${busy?'disabled':''}>Var ska musiken spelas?</button>`:`<div class="spk"><b>Var ska musiken spelas?</b>${spk.map(x=>`<button data-a="spkset" data-v="${esc(x.id)}" aria-pressed="${store('dev')==x.id}">${esc(x.n)}</button>`).join('')||'<p>Hittar ingen enhet. Öppna Spotify på den enhet som ska spela och tryck på Sök igen.</p>'}<button data-a="spk">Sök igen</button></div>`;
 const V={
 join(){return `<h1>Good evening Europe</h1><div class="ask"><b>Gå med i ett spel</b>${note?`<p id="msg" class="warn" role="status">${esc(note)}</p>`:''}${joinBox()}<p>Du behöver inte Spotify. Låtarna spelas hos spelledaren.</p></div><button data-a="home">Till startsidan</button>`},
 lobby(){const G=client(),P=S.ppl||[];return `<h1>${G?'Du är med!':'Bjud in de andra'}</h1>
@@ -2172,7 +2185,7 @@ play(){const p=S.pl[S.turn],t=p.t;return score()+`
 <div class="big"><h2>${net&&mine()?'Din tur, '+esc(p.n)+'!':esc(p.n)+' gissar'}</h2>
 <p id="msg" role="status" class="${note?'warn':''}">${esc(note||(busy?'Letar upp en låt …':S.lock?'Svaret är låst. Kortet vänds snart.':S.on?!mine()?'Låten spelas. '+p.n+' svarar i sin telefon.':'Låten spelas. Var hör den hemma?':client()?'Väntar på att spelledaren startar låten.':'Ingen ser vilken låt det blir.'))}</p>
 ${client()?'':S.on?`<div class="row"><button data-a="pause" ${busy?'disabled':''}>${ic(playing?'M6 4h4v16H6zM14 4h4v16h-4z':'M7 4v16l13-8z')}${playing?'Pausa':'Fortsätt'}</button><button data-a="play" ${busy?'disabled':''}>${ic('M12 5V1L6 6l6 5V7a5.5 5.5 0 1 1-5.5 5.5h-2A7.5 7.5 0 1 0 12 5z')}Från början</button></div>`:`<button class="main" data-a="play" ${busy?'disabled':''}>${busy?'Letar …':'Spela låt'}</button>`}
-${note?'<a class="btn" href="https://open.spotify.com/" target="_blank" rel="noopener">Öppna Spotify</a>':''}</div>
+${note?'<a class="btn" href="https://open.spotify.com/" target="_blank" rel="noopener">Öppna Spotify</a>':''}${client()?'':speakers()}</div>
 ${brill()}
 ${S.on&&mine()&&!S.lock&&(net||!S.br||S.br.done)?`<div class="ask"><b>${easy()?'Skriv låt och land. Båda rätt ger en token':'Skriv vad du vet innan du väljer plats'}</b><div class="ans">${Q().map(([i,x,o])=>`<label>${x}<input id="g${i}" data-g="${i}" ${o} maxlength="60" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="next" value="${esc(said(i))}"></label>`).join('')}</div><p>Lämna tomt om du inte vet. Små stavfel gör inget.${easy()?'':' Alla fem rätt ger också en token.'}</p></div>`:''}
 <div class="tl"><h2>${mine()&&!S.lock?'Var hör låten hemma?':esc(p.n)+'s tidslinje'}</h2>${mine()&&!S.lock?t.map((k,i)=>gap(t,i)+mini(by[k])).join('')+gap(t,t.length):t.map(k=>mini(by[k])).join('')}</div>
@@ -2232,7 +2245,9 @@ const A={
  begin(){hush();heard=null;note='';S.deck=shuf(pool().map(c=>c.id));S.pl=S.ppl.map(p=>({id:p.id,n:p.n,b:0,u:0,k:0,t:[S.deck.pop()]}));S.turn=0;S.done=[];S.ph='play';draw();render(1)},
  play(){if(sdk?.activateElement)sdk.activateElement();run(async()=>{const id=await device();
    if(!S.on||uris[S.cur]===undefined)for(let n=0;S.cur&&!await uriFor(by[S.cur]);n++){if(n>14)throw fail('none');draw()}
-   if(!S.cur)return;await put('play',id,{uris:[uris[S.cur]],position_ms:0});playing=true;S.on=true})},
+   if(!S.cur)return;await begin1(id,uris[S.cur]);playing=true;S.on=true})},
+ spk(){run(async()=>{const d=((await api('/me/player/devices'))?.devices||[]).filter(x=>x.id&&!x.is_restricted&&x.id!=sdkId);spk=[...(sdkId?[{id:'WEB',n:'Den här webbläsaren'}]:[]),...d.map(x=>({id:x.id,n:x.name||'Spotify'}))]})},
+ spkset(_,v){store('dev',v);if(v=='WEB')sdkBad=false;spk=null;if(S.on)A.play();else render()},
  pause(){run(async()=>{await put(playing?'pause':'play');playing=!playing})},
  login(){const c=$('#cid').value.trim();if(!/^[0-9a-f]{32}$/i.test(c)){note='Client ID ska vara 32 tecken, bara siffror och bokstäverna a till f.';store('cid',c);render();return}login(c)},
  out(){hush();tok=null;store('tok',null);note='';render()},
