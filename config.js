@@ -1,3 +1,2 @@
-// Adressen till er databas i Firebase. Klistra in den mellan citattecknen, till exempel
-// window.RUM_URL = "https://good-evening-europe-default-rtdb.europe-west1.firebasedatabase.app";
-window.RUM_URL = "";
+// Adressen till spelets databas i Firebase. Den används för rummen.
+window.RUM_URL = "https://good-evening-europe-c177c-default-rtdb.europe-west1.firebasedatabase.app";
