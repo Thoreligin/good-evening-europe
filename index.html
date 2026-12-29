@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="sv"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Good evening Europe</title>
+<title>Good evening Europe!</title>
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0f0b30">
 <meta name="mobile-web-app-capable" content="yes">
@@ -16,6 +16,7 @@
 :root{color-scheme:dark;--bg:#0f0b30;--panel:#1f164a;--deep:#2e2161;--ink:#fff;--mag:#b22d84;--pink:#ec6fcb;--sky:#90e3fc;--sea:#223e65;--mute:#cbc3ee;--line:#6655ac}
 *{box-sizing:border-box;min-width:0}
 #stars,#fx{position:fixed;inset:0;width:100%;height:100vh;height:100lvh;pointer-events:none}#stars{background:radial-gradient(95% 55% at 0 100%,#1c3f7c,#1c3f7c00),radial-gradient(85% 60% at 100% 28%,#5d1766,#5d176600),var(--bg)}
+body,button{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:manipulation}input,code{-webkit-user-select:text;user-select:text}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
 h1,h2,.year{font-family:Figtree,system-ui,sans-serif;font-weight:800;line-height:1.1;margin:0}
 h1{font-size:clamp(32px,9vw,52px)}h2{font-size:26px}p{margin:0}
@@ -48,7 +49,7 @@ fieldset{border:0;padding:0;margin:0;display:grid;gap:8px}legend{padding:0 0 8px
 .mini .year{font-size:28px;color:var(--pink)}.mini b{display:block;line-height:1.25}
 .mini:has(.hear){grid-template-columns:82px 1fr 48px}.hear{padding:0;width:48px;height:48px;border-radius:50%}.mini .hear{background:var(--mag)}.mini .hear[aria-pressed=true]{background:var(--sky);color:var(--bg)}
 .code{font-size:44px;font-weight:800;letter-spacing:.18em;margin-right:-.18em;color:var(--sky)}.qr{width:min(230px,70%);margin:auto;border-radius:12px;display:block}.who{background:var(--deep);border:1px solid var(--line);border-radius:12px;padding:6px 8px 6px 14px;min-height:50px}.who button{background:#0f0b30}.ask .main{margin-bottom:10px}.main.alt{background:linear-gradient(100deg,#96308a,#b92d85);color:#fff}.res button:disabled{opacity:1}#net{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:var(--mag);border-radius:12px;padding:12px 14px;font-weight:600;text-align:center}
-.bar{height:6px;border-radius:3px;background:#0f0b30;overflow:hidden;margin:10px 0}.bar i{display:block;height:100%;background:var(--pink);transform-origin:left;animation:bar linear forwards}@keyframes bar{to{transform:scaleX(0)}}.spk{display:grid;gap:8px}.spk button[data-a=spk]{background:none}.brl{text-align:center;font-weight:800;color:var(--pink)}.go{background:linear-gradient(100deg,#ec6fcb,#ffb0e6 50%,#ec6fcb);color:var(--bg);border:0;font-weight:800;min-height:50px}.ask.brill{background:#4a1c5cf0;border-color:var(--pink)}.ask.brill>b{color:#ffb0e6}.brill p{margin:6px 0}.brill .row{margin-top:8px}
+.spk{display:grid;gap:8px}.spk button[data-a=spk]{background:none}.count{font-weight:600}.count b{display:block;font-size:64px;font-weight:800;line-height:1.1;color:var(--pink)}.tapme{color:var(--sky);font-weight:700}#toast{position:fixed;inset:0;z-index:70;display:grid;place-items:center;padding:24px;background:#0f0b30aa}#toast div{background:linear-gradient(120deg,#96286f,#4f2a7c);border:2px solid var(--pink);border-radius:20px;padding:26px 28px;max-width:340px;text-align:center;font-size:19px;font-weight:600;box-shadow:0 0 34px 8px #ff4fb888}#toast b{display:block;font-size:30px;font-weight:800;margin-bottom:8px}.brl{text-align:center;font-weight:800;color:var(--pink)}.go{background:linear-gradient(100deg,#ec6fcb,#ffb0e6 50%,#ec6fcb);color:var(--bg);border:0;font-weight:800;min-height:50px}.ask.brill{background:#4a1c5cf0;border-color:var(--pink)}.ask.brill>b{color:#ffb0e6}.brill p{margin:6px 0}.brill .row{margin-top:8px}
 .mini.new{outline:4px solid var(--sky)}
 .ans{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}.ans label{font-weight:600;font-size:14px;display:grid;gap:4px}.ans label:nth-child(n+3){grid-column:1/-1}.ans input{background:var(--bg)}#left{text-align:center}.res{display:grid;gap:6px}.res button{justify-content:space-between;text-align:left;gap:12px}.res b{display:block;font-weight:800;overflow-wrap:anywhere}.res span+span{flex:none}
 .ask{background:#223e65ee;border:1px solid #4f8fae;border-radius:14px;padding:14px 16px}.ask>b{color:var(--sky);font-size:18px}.ask ul{margin:6px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:4px 16px}.ask li::before{content:'?  ';font-weight:800}.sum{font-size:20px;text-align:center}#msg:empty{display:none}.step{text-align:left;display:grid;gap:8px}.step .btn{flex:1 1 auto}
@@ -827,7 +828,7 @@ const SONGS=[
 "1997|Marc Roberts|Mysterious Woman|Irland|2|e",
 "1997|Sebnem Paker and Group Etnic|Dinle|Turkiet|3|",
 "1997|Jalisse|Fiumi Di Parole|Italien|4|",
-"1997|Chara and Andreas Konstantinou|Mana Mou|Cypern|5|",
+"1997|Chara and Andreas Konstantinou|Mana Mou|Cypern|5|f",
 "1997|Marcos Llunas|Sin Rencor|Spanien|6|",
 "1997|Fanny|Sentiments Songes|Frankrike|7|",
 "1997|Maarja-Liis Ilus|Keelatud Maa|Estland|8|",
@@ -836,11 +837,11 @@ const SONGS=[
 "1997|Anna Maria Jopek|Ale Jestem|Polen|11|",
 "1997|Marianna Zorba|Horepse|Grekland|12|e",
 "1997|VIP|Miert Kell, Hogy Elmenj?|Ungern|12|",
-"1997|Blond|Bara hon älskar mig|Sverige|14|ke",
+"1997|Blond|Bara hon älskar mig|Sverige|14|kef",
 "1997|Alla Pugachova|Primadonna|Ryssland|15|",
 "1997|Kølig Kaj|Stemmen I Mit Liv|Danmark|16|",
-"1997|ENI|Probudi Me|Kroatien|17|",
-"1997|Bianca Schomburg|Zeit|Tyskland|18|e",
+"1997|ENI|Probudi Me|Kroatien|17|f",
+"1997|Bianca Schomburg|Zeit|Tyskland|18|ef",
 "1997|Alma Cardzic|Goodbye|Bosnien och Hercegovina|18|",
 "1997|Paul Oscar|Minn Hinsti Dans|Island|20|",
 "1997|Bettina Soriat|One Step|Österrike|21|",
@@ -855,7 +856,7 @@ const SONGS=[
 "1998|Danijela|Neka Mi Ne Svane|Kroatien|5|e",
 "1998|Mélanie Cohl|Dis Oui|Belgien|6|",
 "1998|Guildo Horn|Guildo hat euch lieb!|Tyskland|7|e",
-"1998|Lars A. Fredriksen|Alltid Sommer|Norge|8|",
+"1998|Lars A. Fredriksen|Alltid Sommer|Norge|8|f",
 "1998|Dawn|Is Always Over Now?|Irland|9|",
 "1998|Jill Johnson|Kärleken är|Sverige|10|k",
 "1998|Michael Hajiyanni|Genesis|Cypern|11|",
@@ -896,17 +897,17 @@ const SONGS=[
 "1999|Rui Bandeira|Como Tudo Começou|Portugal|21|",
 "1999|Marlain Angelidou|Tha'nai Erotas|Cypern|22|",
 "1999|Lydia|No Quiero Escuchar|Spanien|23|",
-"2000|Olsen Brothers|Fly on the Wings of Love|Danmark|1|k",
+"2000|Olsen Brothers|Fly on the Wings of Love|Danmark|1|kf",
 "2000|Alsou|Solo|Ryssland|2|",
-"2000|BrainStorm|My Star|Lettland|3|e",
+"2000|BrainStorm|My Star|Lettland|3|ef",
 "2000|Ines|Once In A Lifetime|Estland|4|",
-"2000|Stefan Raab|Wadde Hadde Dudde Da|Tyskland|5|",
+"2000|Stefan Raab|Wadde Hadde Dudde Da|Tyskland|5|f",
 "2000|Eamonn Toal|Millennium Of Love|Irland|6|",
-"2000|Roger Pontare|When Spirits Are Calling My Name|Sverige|7|ke",
+"2000|Roger Pontare|When Spirits Are Calling My Name|Sverige|7|kef",
 "2000|Claudette Pace|Desire|Malta|8|",
 "2000|Goran Karan|Kada Zaspu Andeli|Kroatien|9|",
 "2000|Pinar Ayhan & S.O.S. band|Yorgunum Anla|Turkiet|10|",
-"2000|Charmed|My Heart Goes Boom|Norge|11|e",
+"2000|Charmed|My Heart Goes Boom|Norge|11|ef",
 "2000|August & Telma|Tell Me!|Island|12|",
 "2000|Linda Wagenmakers|No Goodbyes|Nederländerna|13|",
 "2000|The rounder girls|All To You|Österrike|14|",
@@ -944,7 +945,7 @@ const SONGS=[
 "2001|TwoTricky|Angel|Island|22|",
 "2001|Haldor Lægreid|On My Own|Norge|22|",
 "2002|Marie N|I Wanna|Lettland|1|ke",
-"2002|Ira Losco|7th Wonder|Malta|2|",
+"2002|Ira Losco|7th Wonder|Malta|2|f",
 "2002|Jessica Garlick|Come Back|Storbritannien|3|",
 "2002|Sahléne|Runaway|Estland|3|",
 "2002|Sandrine François|Il Faut Du Temps|Frankrike|5|",
@@ -959,7 +960,7 @@ const SONGS=[
 "2002|Sergio & the Ladies|Sister|Belgien|13|",
 "2002|Sestre|Samo Ljubezen|Slovenien|13|",
 "2002|Buket Bengisu & Saphire|Leylaklar Soldu Kalbinde|Turkiet|16|",
-"2002|Michalis Rakintzis|S.A.G.A.P.O.|Grekland|17|e",
+"2002|Michalis Rakintzis|S.A.G.A.P.O.|Grekland|17|ef",
 "2002|Manuel Ortega|Say A Word|Österrike|18|",
 "2002|Karolina|Od Nas Zavisi|Nordmakedonien|19|",
 "2002|Laura|Addicted To You|Finland|20|",
@@ -1001,13 +1002,13 @@ const SONGS=[
 "2004|Lena Philipsson|It Hurts|Sverige|5|k",
 "2004|Anjeza Shahini|The Image Of You|Albanien|7|",
 "2004|Max|Can't Wait Until Tonight|Tyskland|8|",
-"2004|Deen|In The Disco|Bosnien och Hercegovina|9|e",
+"2004|Deen|In The Disco|Bosnien och Hercegovina|9|ef",
 "2004|Ramón|Para Llenarme De Ti|Spanien|10|",
 "2004|Julia Savicheva|Believe Me|Ryssland|11|",
-"2004|Julie & Ludwig|On Again... Off Again|Malta|12|",
+"2004|Julie & Ludwig|On Again... Off Again|Malta|12|f",
 "2004|Ivan Mikulic|You Are The Only One|Kroatien|12|",
 "2004|Tose Proeski|Life|Nordmakedonien|14|",
-"2004|Jonatan Cerrada|A Chaque Pas|Frankrike|15|",
+"2004|Jonatan Cerrada|A Chaque Pas|Frankrike|15|f",
 "2004|James Fox|Hold On To Our Love|Storbritannien|16|",
 "2004|Blue Cafe|Love Song|Polen|17|",
 "2004|Sanda Ladosi|I Admit|Rumänien|18|",
@@ -1019,7 +1020,7 @@ const SONGS=[
 "2004|Knut Anders Sørum|High|Norge|24|",
 "2004|Neiokõsõ|Tii|Estland|0|",
 "2004|David D'or|Le'ha'amin|Israel|0|",
-"2004|Tomas Thordarson|Shame On You|Danmark|0|",
+"2004|Tomas Thordarson|Shame On You|Danmark|0|f",
 "2004|Jari Sillanpää|Takes 2 To Tango|Finland|0|",
 "2004|Sofia|Foi Magia|Portugal|0|",
 "2004|Linas ir Simona|What's Happened To Your Love|Litauen|0|",
@@ -1068,12 +1069,12 @@ const SONGS=[
 "2005|Marian van de Wal|La Mirada Interior|Andorra|0|",
 "2005|Lise Darly|Tout De Moi|Monaco|0|",
 "2005|Laura and the Lovers|Little By Little|Litauen|0|",
-"2006|Lordi|Hard Rock Hallelujah|Finland|1|k",
-"2006|Dima Bilan|Never Let You Go|Ryssland|2|e",
+"2006|Lordi|Hard Rock Hallelujah|Finland|1|kf",
+"2006|Dima Bilan|Never Let You Go|Ryssland|2|ef",
 "2006|Hari Mata Hari|Lejla|Bosnien och Hercegovina|3|",
 "2006|Mihai Traistariu|Tornero|Rumänien|4|",
 "2006|Carola|Invincible|Sverige|5|k",
-"2006|LT United|We Are The Winners|Litauen|6|",
+"2006|LT United|We Are The Winners|Litauen|6|f",
 "2006|Tina Karol|Show Me Your Love|Ukraina|7|",
 "2006|André|Without Your Love|Armenien|8|",
 "2006|Anna Vissi|Everything|Grekland|9|",
@@ -1081,13 +1082,13 @@ const SONGS=[
 "2006|Sibel Tüzün|Superstar|Turkiet|11|",
 "2006|Elena Risteska|Ninanajna|Nordmakedonien|12|",
 "2006|Severina|Moja štikla|Kroatien|12|",
-"2006|Christine Guldbrandsen|Alvedansen|Norge|14|e",
+"2006|Christine Guldbrandsen|Alvedansen|Norge|14|ef",
 "2006|Texas Lightning|No, No, Never|Tyskland|14|k",
 "2006|Six4One|If We All Give A Little|Schweiz|16|",
 "2006|Cosmos|I Hear Your Heart|Lettland|16|",
 "2006|Sidsel Ben Semmane|Twist Of Love|Danmark|18|",
 "2006|Daz Sampson|Teenage Life|Storbritannien|19|",
-"2006|Arsenium & Natalia Gordienko|Loca|Moldavien|20|",
+"2006|Arsenium & Natalia Gordienko|Loca|Moldavien|20|f",
 "2006|Las Ketchup|Bloody Mary|Spanien|21|",
 "2006|Virginie Pouchin|Il était Temps|Frankrike|22|",
 "2006|Eddie Butler|Ze Hazman|Israel|23|",
@@ -1121,8 +1122,8 @@ const SONGS=[
 "2007|Karolina|Mojot Svet|Nordmakedonien|14|",
 "2007|Alenka Gotar|Cvet Z Juga|Slovenien|15|",
 "2007|Bonaparti.lv|Questa Notte|Lettland|16|",
-"2007|Hanna Pakarinen|Leave Me Alone|Finland|17|",
-"2007|The Ark|The Worrying Kind|Sverige|18|ke",
+"2007|Hanna Pakarinen|Leave Me Alone|Finland|17|f",
+"2007|The Ark|The Worrying Kind|Sverige|18|kef",
 "2007|Roger Cicero|Frauen Regieren Die Welt|Tyskland|19|",
 "2007|NASH|I Love You Mi Vida|Spanien|20|",
 "2007|4Fun|Love Or Leave|Litauen|21|",
@@ -1147,18 +1148,18 @@ const SONGS=[
 "2007|The KMG's|Love Power|Belgien|0|",
 "2007|Eric Papilaya|Get A Life - Get Alive|Österrike|0|",
 "2007|Kabát|Malá Dáma|Tjeckien|0|k",
-"2008|Dima Bilan|Believe|Ryssland|1|ke",
-"2008|Ani Lorak|Shady Lady|Ukraina|2|k",
+"2008|Dima Bilan|Believe|Ryssland|1|kef",
+"2008|Ani Lorak|Shady Lady|Ukraina|2|kf",
 "2008|Kalomira|Secret Combination|Grekland|3|",
 "2008|Sirusho|Qele, Qele|Armenien|4|",
 "2008|Maria|Hold On Be Strong|Norge|5|",
 "2008|Jelena Tomašević feat. Bora Dugic|Oro|Serbien|6|",
 "2008|Mor ve Ötesi|Deli|Turkiet|7|k",
-"2008|Elnur & Samir|Day After Day|Azerbajdzjan|8|",
+"2008|Elnur & Samir|Day After Day|Azerbajdzjan|8|f",
 "2008|Boaz|The Fire In Your Eyes|Israel|9|",
 "2008|Laka|Pokušaj|Bosnien och Hercegovina|10|",
 "2008|Diana Gurtskaya|Peace Will Come|Georgien|11|",
-"2008|Pirates Of The Sea|Wolves Of The Sea|Lettland|12|e",
+"2008|Pirates Of The Sea|Wolves Of The Sea|Lettland|12|ef",
 "2008|Vânia Fernandes|Senhora Do Mar (Negras Águas)|Portugal|13|",
 "2008|Euroband|This Is My Life|Island|14|",
 "2008|Simon Mathew|All Night Long|Danmark|15|",
@@ -1191,24 +1192,24 @@ const SONGS=[
 "2008|Csézy|Candlelight|Ungern|0|",
 "2008|Miodio|Complice|San Marino|0|",
 "2009|Alexander Rybak|Fairytale|Norge|1|ke",
-"2009|Yohanna|Is It True?|Island|2|k",
+"2009|Yohanna|Is It True?|Island|2|kf",
 "2009|AySel & Arash|Always|Azerbajdzjan|3|k",
 "2009|Hadise|Düm Tek Tek|Turkiet|4|k",
 "2009|Jade Ewen|It's My Time|Storbritannien|5|",
-"2009|Urban Symphony|Rändajad|Estland|6|",
+"2009|Urban Symphony|Rändajad|Estland|6|f",
 "2009|Sakis Rouvas|This Is Our Night|Grekland|7|e",
 "2009|Patricia Kaas|Et S'il Fallait Le Faire|Frankrike|8|",
 "2009|Regina|Bistra Voda|Bosnien och Hercegovina|9|",
 "2009|Inga & Anush|Jan Jan|Armenien|10|",
-"2009|Anastasia Prikhodko|Mamo|Ryssland|11|",
+"2009|Anastasia Prikhodko|Mamo|Ryssland|11|f",
 "2009|Svetlana Loboda|Be my Valentine! (Anti-crisis Girl)|Ukraina|12|",
 "2009|Brinck|Believe Again|Danmark|13|",
-"2009|Nelly Ciobanu|Hora Din Moldova|Moldavien|14|",
+"2009|Nelly Ciobanu|Hora Din Moldova|Moldavien|14|f",
 "2009|Flor-de-lis|Todas As Ruas Do Amor|Portugal|15|",
 "2009|Noa & Mira Awad|There Must Be Another Way|Israel|16|",
-"2009|Kejsi Tola|Carry Me In Your Dreams|Albanien|17|",
+"2009|Kejsi Tola|Carry Me In Your Dreams|Albanien|17|f",
 "2009|Igor Cukrov feat. Andrea|Lijepa Tena|Kroatien|18|",
-"2009|Elena|The Balkan Girls|Rumänien|19|e",
+"2009|Elena|The Balkan Girls|Rumänien|19|ef",
 "2009|Alex Swings Oscar Sings!|Miss Kiss Kiss Bang|Tyskland|20|e",
 "2009|Malena Ernman|La voix|Sverige|21|k",
 "2009|Chiara|What If We|Malta|22|",
@@ -1231,19 +1232,19 @@ const SONGS=[
 "2009|Krassimir Avramov|Illusion|Bulgarien|0|",
 "2009|Intars Busulis|Probka|Lettland|0|",
 "2009|Copycat|Copycat|Belgien|0|",
-"2009|Gipsy.cz|Aven Romale|Tjeckien|0|e",
+"2009|Gipsy.cz|Aven Romale|Tjeckien|0|ef",
 "2010|Lena|Satellite|Tyskland|1|k",
-"2010|maNga|We Could Be the Same|Turkiet|2|ke",
+"2010|maNga|We Could Be the Same|Turkiet|2|kef",
 "2010|Paula Seling & Ovi|Playing With Fire|Rumänien|3|",
 "2010|Chanée & N'evergreen|In A Moment Like This|Danmark|4|",
 "2010|Safura|Drip Drop|Azerbajdzjan|5|",
-"2010|Tom Dice|Me And My Guitar|Belgien|6|",
+"2010|Tom Dice|Me And My Guitar|Belgien|6|f",
 "2010|Eva Rivas|Apricot Stone|Armenien|7|",
 "2010|Giorgos Alkaios & Friends|OPA|Grekland|8|",
 "2010|Sofia Nizharadze|Shine|Georgien|9|",
 "2010|Alyosha|Sweet People|Ukraina|10|",
 "2010|Peter Nalitch & Friends|Lost And Forgotten|Ryssland|11|e",
-"2010|Jessy Matador|Allez Olla Olé|Frankrike|12|k",
+"2010|Jessy Matador|Allez Olla Olé|Frankrike|12|kf",
 "2010|Milan Stanković|Ovo Je Balkan|Serbien|13|",
 "2010|Harel Skaat|Milim|Israel|14|",
 "2010|Daniel Diges|Algo Pequeñito|Spanien|15|e",
@@ -1251,9 +1252,9 @@ const SONGS=[
 "2010|Vukašin Brajić|Thunder and Lightning|Bosnien och Hercegovina|17|",
 "2010|Filipa Azevedo|Há Dias Assim|Portugal|18|",
 "2010|Hera Björk|Je Ne Sais Quoi|Island|19|",
-"2010|Didrik Solli-Tangen|My Heart Is Yours|Norge|20|",
+"2010|Didrik Solli-Tangen|My Heart Is Yours|Norge|20|f",
 "2010|Jon Lilygreen & The Islanders|Life Looks Better In Spring|Cypern|21|",
-"2010|Sunstroke Project & Olia Tira|Run Away|Moldavien|22|ke",
+"2010|Sunstroke Project & Olia Tira|Run Away|Moldavien|22|kef",
 "2010|Niamh Kavanagh|It's For You|Irland|23|",
 "2010|3+2|Butterflies|Belarus|24|",
 "2010|Josh|That Sounds Good To Me|Storbritannien|25|",
@@ -1286,15 +1287,15 @@ const SONGS=[
 "2011|Maja Keuc|No One|Slovenien|13|",
 "2011|Nina|Čaroban|Serbien|14|",
 "2011|Amaury Vassili|Sognu|Frankrike|15|",
-"2011|Alexej Vorobjov|Get You|Ryssland|16|",
+"2011|Alexej Vorobjov|Get You|Ryssland|16|f",
 "2011|Hotel FM|Change|Rumänien|17|",
 "2011|Nadine Beiler|The Secret Is Love|Österrike|18|",
 "2011|Evelina Sašenko|C'est Ma Vie|Litauen|19|",
 "2011|Sjonni's Friends|Coming Home|Island|20|",
-"2011|Paradise Oskar|Da Da Dam|Finland|21|e",
+"2011|Paradise Oskar|Da Da Dam|Finland|21|ef",
 "2011|Kati Wolf|What About My Dreams?|Ungern|22|",
 "2011|Lucía Pérez|Que Me Quiten Lo Bailao|Spanien|23|",
-"2011|Getter Jaani|Rockefeller Street|Estland|24|ke",
+"2011|Getter Jaani|Rockefeller Street|Estland|24|kef",
 "2011|Anna Rossinelli|In Love For A While|Schweiz|25|",
 "2011|Glen Vella|One Life|Malta|0|",
 "2011|Emmy|Boom Boom|Armenien|0|",
@@ -1329,14 +1330,14 @@ const SONGS=[
 "2012|Kaliopi|Crno I Belo|Nordmakedonien|13|",
 "2012|Donny Montell|Love Is Blind|Litauen|14|",
 "2012|Gaitana|Be My Guest|Ukraina|15|",
-"2012|Ivi Adamou|La La Love|Cypern|16|ke",
+"2012|Ivi Adamou|La La Love|Cypern|16|kef",
 "2012|Eleftheria Eleftheriou|Aphrodisiac|Grekland|17|",
 "2012|Maya Sar|Korake Ti Znam|Bosnien och Hercegovina|18|",
-"2012|Jedward|Waterline|Irland|19|",
+"2012|Jedward|Waterline|Irland|19|f",
 "2012|Greta Salóme & Jónsi|Never Forget|Island|20|",
 "2012|Kurt Calleja|This Is The Night|Malta|21|",
 "2012|Anggun|Echo (You And I)|Frankrike|22|",
-"2012|Soluna Samay|Should've Known Better|Danmark|23|",
+"2012|Soluna Samay|Should've Known Better|Danmark|23|f",
 "2012|Compact Disco|Sound Of Our Hearts|Ungern|24|",
 "2012|Engelbert Humperdinck|Love Will Set You Free|Storbritannien|25|e",
 "2012|Tooji|Stay|Norge|26|",
@@ -1349,7 +1350,7 @@ const SONGS=[
 "2012|Joan Franka|You And Me|Nederländerna|0|",
 "2012|Litesound|We Are The Heroes|Belarus|0|",
 "2012|Izabo|Time|Israel|0|",
-"2012|Valentina Monetta|The Social Network Song (Oh Oh – Uh - Oh Oh)|San Marino|0|",
+"2012|Valentina Monetta|The Social Network Song (Oh Oh – Uh - Oh Oh)|San Marino|0|f",
 "2012|Eva Boto|Verjamem|Slovenien|0|",
 "2012|Max Jason Mai|Don't Close Your Eyes|Slovakien|0|",
 "2012|Rambo Amadeus|Euro Neuro|Montenegro|0|",
@@ -1364,11 +1365,11 @@ const SONGS=[
 "2013|Koza Mostra feat. Agathon Iakovidis|Alcohol Is Free|Grekland|6|e",
 "2013|Marco Mengoni|L'Essenziale|Italien|7|k",
 "2013|Gianluca|Tomorrow|Malta|8|e",
-"2013|Anouk|Birds|Nederländerna|9|e",
+"2013|Anouk|Birds|Nederländerna|9|ef",
 "2013|ByeAlex|Kedvesem|Ungern|10|e",
 "2013|Aliona Moon|O Mie|Moldavien|11|",
 "2013|Roberto Bellarosa|Love Kills|Belgien|12|",
-"2013|Cezar|It's My Life|Rumänien|13|e",
+"2013|Cezar|It's My Life|Rumänien|13|ef",
 "2013|Robin Stjernberg|You|Sverige|14|k",
 "2013|Nodi Tatishvili & Sophie Gelovani|Waterfall|Georgien|15|",
 "2013|Alyona Lanskaya|Solayoh|Belarus|16|",
@@ -1407,11 +1408,11 @@ const SONGS=[
 "2014|Ruth Lorenzo|Dancing in the rain|Spanien|10|",
 "2014|Softengine|Something Better|Finland|11|",
 "2014|Paula Seling & OVI|Miracle|Rumänien|12|",
-"2014|Sebalter|Hunter Of Stars|Schweiz|13|e",
+"2014|Sebalter|Hunter Of Stars|Schweiz|13|ef",
 "2014|Donatan & Cleo|My Słowianie - We Are Slavic|Polen|14|",
 "2014|Pollapönk|No Prejudice|Island|15|e",
 "2014|Teo|Cheesecake|Belarus|16|e",
-"2014|Molly|Children of the Universe|Storbritannien|17|",
+"2014|Molly|Children of the Universe|Storbritannien|17|f",
 "2014|Elaiza|Is It Right|Tyskland|18|e",
 "2014|Sergej Ćetković|Moj Svijet|Montenegro|19|",
 "2014|Freaky Fortune feat. RiskyKidd|Rise Up|Grekland|20|e",
@@ -1426,21 +1427,21 @@ const SONGS=[
 "2014|Can-Linn feat. Kasey Smith|Heartbeat|Irland|0|",
 "2014|Tanja|Amazing|Estland|0|",
 "2014|Tijana|To the Sky|Nordmakedonien|0|",
-"2014|Aarzemnieki|Cake To Bake|Lettland|0|e",
+"2014|Aarzemnieki|Cake To Bake|Lettland|0|ef",
 "2014|Axel Hirsoux|Mother|Belgien|0|",
 "2014|Hersi|One Night's Anger|Albanien|0|",
 "2014|Mei Finegold|Same Heart|Israel|0|",
 "2014|The Shin and Mariko|Three Minutes To Earth|Georgien|0|",
 "2014|Cristina Scarlat|Wild Soul|Moldavien|0|",
-"2015|Måns Zelmerlöw|Heroes|Sverige|1|k",
-"2015|Polina Gagarina|A Million Voices|Ryssland|2|",
+"2015|Måns Zelmerlöw|Heroes|Sverige|1|kf",
+"2015|Polina Gagarina|A Million Voices|Ryssland|2|f",
 "2015|Il Volo|Grande amore|Italien|3|ke",
 "2015|Loïc Nottet|Rhythm Inside|Belgien|4|ke",
 "2015|Guy Sebastian|Tonight Again|Australien|5|",
 "2015|Aminata Savadogo|Love Injected|Lettland|6|",
-"2015|Elina Born & Stig Rästa|Goodbye to Yesterday|Estland|7|e",
+"2015|Elina Born & Stig Rästa|Goodbye to Yesterday|Estland|7|ef",
 "2015|Mørland & Debrah Scarlett|A Monster Like Me|Norge|8|e",
-"2015|Nadav Guedj|Golden Boy|Israel|9|e",
+"2015|Nadav Guedj|Golden Boy|Israel|9|ef",
 "2015|Bojana Stamenov|Beauty Never Lies|Serbien|10|",
 "2015|Nina Sublatti|Warrior|Georgien|11|",
 "2015|Elnur Hüseynov|Hour Of The Wolf|Azerbajdzjan|12|",
@@ -1476,23 +1477,23 @@ const SONGS=[
 "2016|Dami Im|Sound of Silence|Australien|2|ke",
 "2016|Sergey Lazarev|You Are the Only One|Ryssland|3|ke",
 "2016|Poli Genova|If Love Was a Crime|Bulgarien|4|e",
-"2016|Frans|If I Were Sorry|Sverige|5|k",
-"2016|Amir|J'ai Cherché|Frankrike|6|k",
+"2016|Frans|If I Were Sorry|Sverige|5|kf",
+"2016|Amir|J'ai Cherché|Frankrike|6|kf",
 "2016|Iveta Mukuchyan|LoveWave|Armenien|7|",
 "2016|Michał Szpak|Color of Your Life|Polen|8|e",
 "2016|Donny Montell|I've Been Waiting for This Night|Litauen|9|",
 "2016|Laura Tesoro|What's the Pressure|Belgien|10|",
 "2016|Douwe Bob|Slow Down|Nederländerna|11|e",
 "2016|Ira Losco|Walk on Water|Malta|12|",
-"2016|Zoë|Loin d'ici|Österrike|13|",
-"2016|Hovi Star|Made of Stars|Israel|14|",
+"2016|Zoë|Loin d'ici|Österrike|13|f",
+"2016|Hovi Star|Made of Stars|Israel|14|f",
 "2016|Justs|Heartbeat|Lettland|15|",
 "2016|Francesca Michielin|No Degree of Separation|Italien|16|",
 "2016|Samra|Miracle|Azerbajdzjan|17|",
 "2016|Sanja Vučić ZAA|Goodbye (Shelter)|Serbien|18|",
 "2016|Freddie|Pioneer|Ungern|19|",
 "2016|Nika Kocharov & Young Georgian Lolitaz|Midnight Gold|Georgien|20|e",
-"2016|Minus One|Alter Ego|Cypern|21|e",
+"2016|Minus One|Alter Ego|Cypern|21|ef",
 "2016|Barei|Say Yay!|Spanien|22|",
 "2016|Nina Kraljić|Lighthouse|Kroatien|23|",
 "2016|Joe & Jake|You're Not Alone|Storbritannien|24|",
@@ -1516,11 +1517,11 @@ const SONGS=[
 "2016|Jüri Pootsmann|Play|Estland|0|",
 "2017|Salvador Sobral|Amar pelos dois|Portugal|1|k",
 "2017|Kristian Kostov|Beautiful Mess|Bulgarien|2|k",
-"2017|SunStroke Project|Hey, Mamma!|Moldavien|3|ke",
-"2017|Blanche|City Lights|Belgien|4|ke",
+"2017|SunStroke Project|Hey, Mamma!|Moldavien|3|kef",
+"2017|Blanche|City Lights|Belgien|4|kef",
 "2017|Robin Bengtsson|I Can't Go On|Sverige|5|k",
 "2017|Francesco Gabbani|Occidentali's Karma|Italien|6|ke",
-"2017|Ilinca feat. Alex Florea|Yodel It!|Rumänien|7|",
+"2017|Ilinca feat. Alex Florea|Yodel It!|Rumänien|7|f",
 "2017|Joci Pápai|Origo|Ungern|8|",
 "2017|Isaiah Firebrace|Don't Come Easy|Australien|9|",
 "2017|Jowst|Grab the Moment|Norge|10|",
@@ -1557,20 +1558,20 @@ const SONGS=[
 "2017|Triana Park|Line|Lettland|0|",
 "2017|Valentina Monetta & Jimmie Wilson|Spirit Of The Night|San Marino|0|",
 "2018|Netta|Toy|Israel|1|k",
-"2018|Eleni Foureira|Fuego|Cypern|2|k",
+"2018|Eleni Foureira|Fuego|Cypern|2|kf",
 "2018|Cesár Sampson|Nobody But You|Österrike|3|",
 "2018|Michael Schulte|You Let Me Walk Alone|Tyskland|4|k",
-"2018|Ermal Meta & Fabrizio Moro|Non Mi Avete Fatto Niente|Italien|5|k",
+"2018|Ermal Meta & Fabrizio Moro|Non Mi Avete Fatto Niente|Italien|5|kf",
 "2018|Mikolas Josef|Lie To Me|Tjeckien|6|ke",
 "2018|Benjamin Ingrosso|Dance You Off|Sverige|7|k",
 "2018|Elina Nechayeva|La Forza|Estland|8|",
-"2018|Rasmussen|Higher Ground|Danmark|9|e",
+"2018|Rasmussen|Higher Ground|Danmark|9|ef",
 "2018|DoReDos|My Lucky Day|Moldavien|10|e",
 "2018|Eugent Bushpepa|Mall|Albanien|11|",
 "2018|Ieva Zasimauskaitė|When We're Old|Litauen|12|",
 "2018|Madame Monsieur|Mercy|Frankrike|13|",
 "2018|Equinox|Bones|Bulgarien|14|e",
-"2018|Alexander Rybak|That's How You Write a Song|Norge|15|",
+"2018|Alexander Rybak|That's How You Write a Song|Norge|15|f",
 "2018|Ryan O'Shaughnessy|Together|Irland|16|",
 "2018|Mélovin|Under the Ladder|Ukraina|17|e",
 "2018|Waylon|Outlaw In 'Em|Nederländerna|18|",
@@ -1627,7 +1628,7 @@ const SONGS=[
 "2019|Michael Rice|Bigger Than Us|Storbritannien|26|",
 "2019|Tulia|Pali się|Polen|0|",
 "2019|Joci Pápai|Az én apám|Ungern|0|",
-"2019|Jurij Veklenko|Run with the Lions|Litauen|0|",
+"2019|Jurij Veklenko|Run with the Lions|Litauen|0|f",
 "2019|Anna Odobescu|Stay|Moldavien|0|",
 "2019|Eliot|Wake Up|Belgien|0|",
 "2019|Ester Peony|On a Sunday|Rumänien|0|",
@@ -1649,7 +1650,7 @@ const SONGS=[
 "2020|Montaigne|Don't Break Me|Australien|-2|",
 "2020|VAL|Da vidna|Belarus|-2|",
 "2020|Lesley Roy|Story Of My Life|Irland|-2|",
-"2020|The Roop|On Fire|Litauen|-2|e",
+"2020|The Roop|On Fire|Litauen|-2|ef",
 "2020|Vasil|You|Nordmakedonien|-2|",
 "2020|Little Big|Uno|Ryssland|-2|ke",
 "2020|Ana Soklič|Voda|Slovenien|-2|",
@@ -1667,7 +1668,7 @@ const SONGS=[
 "2020|Benny Cristo|Kemama|Tjeckien|-2|",
 "2020|Uku Suviste|What Love Is|Estland|-2|",
 "2020|Stefania|Superg!rl​|Grekland|-2|",
-"2020|Daði & Gagnamagnið|Think About Things|Island|-2|ke",
+"2020|Daði & Gagnamagnið|Think About Things|Island|-2|kef",
 "2020|Natalia Gordienko|Prison|Moldavien|-2|",
 "2020|Alicja Szemplińska|Empires|Polen|-2|",
 "2020|Senhit|Freaky!|San Marino|-2|",
@@ -1680,10 +1681,10 @@ const SONGS=[
 "2020|Tornike Kipiani|Take Me As I Am|Georgien|-2|",
 "2020|Samanta Tīna|Still Breathing|Lettland|-2|",
 "2020|Elisa|Medo de sentir|Portugal|-2|",
-"2020|Gjon's Tears|Répondez-moi|Schweiz|-2|",
-"2021|Måneskin|Zitti e buoni|Italien|1|ke",
+"2020|Gjon's Tears|Répondez-moi|Schweiz|-2|f",
+"2021|Måneskin|Zitti e buoni|Italien|1|kef",
 "2021|Barbara Pravi|Voilà|Frankrike|2|ke",
-"2021|Gjon's Tears|Tout l'univers|Schweiz|3|k",
+"2021|Gjon's Tears|Tout l'univers|Schweiz|3|kf",
 "2021|Daði og Gagnamagnið|10 Years|Island|4|ke",
 "2021|Go_A|Shum|Ukraina|5|ke",
 "2021|Blind Channel|Dark Side|Finland|6|k",
@@ -1721,7 +1722,7 @@ const SONGS=[
 "2021|Tornike Kipiani|You|Georgien|0|",
 "2021|Samanta Tīna|The Moon Is Rising|Lettland|0|",
 "2022|Kalush Orchestra|Stefania|Ukraina|1|ke",
-"2022|Sam Ryder|Space Man|Storbritannien|2|ke",
+"2022|Sam Ryder|Space Man|Storbritannien|2|kef",
 "2022|Chanel|SloMo|Spanien|3|k",
 "2022|Cornelia Jakobs|Hold Me Closer|Sverige|4|ke",
 "2022|Konstrakta|In Corpore Sano|Serbien|5|e",
@@ -1729,7 +1730,7 @@ const SONGS=[
 "2022|Zdob și Zdub & Advahov Brothers|Trenulețul|Moldavien|7|",
 "2022|Amanda Georgiadi Tenfjord|Die Together|Grekland|8|",
 "2022|Maro|Saudade, saudade|Portugal|9|k",
-"2022|Subwoolfer|Give That Wolf a Banana|Norge|10|ke",
+"2022|Subwoolfer|Give That Wolf a Banana|Norge|10|kef",
 "2022|S10|De Diepte|Nederländerna|11|ke",
 "2022|Ochman|River|Polen|12|",
 "2022|Stefan|Hope|Estland|13|",
@@ -1751,7 +1752,7 @@ const SONGS=[
 "2022|Andromache|Ela|Cypern|0|",
 "2022|Michael Ben David|I.M|Israel|0|",
 "2022|Reddi|The Show|Danmark|0|",
-"2022|Citi Zēni|Eat Your Salad|Lettland|0|",
+"2022|Citi Zēni|Eat Your Salad|Lettland|0|f",
 "2022|Achille Lauro|Stripper|San Marino|0|",
 "2022|Brooke Scullion|That's Rich|Irland|0|",
 "2022|Emma Muscat|I Am What I Am|Malta|0|",
@@ -1767,7 +1768,7 @@ const SONGS=[
 "2023|Alessandra|Queen of Kings|Norge|5|ke",
 "2023|Tvorchi|Heart of Steel|Ukraina|6|",
 "2023|Gustaph|Because of You|Belgien|7|",
-"2023|Alika|Bridges|Estland|8|",
+"2023|Alika|Bridges|Estland|8|f",
 "2023|Voyager|Promise|Australien|9|",
 "2023|Vesna|My Sister's Crown|Tjeckien|10|k",
 "2023|Monika Linkytė|Stay|Litauen|11|",
@@ -1779,7 +1780,7 @@ const SONGS=[
 "2023|Blanca Paloma|Eaea|Spanien|17|",
 "2023|Pasha Parfeni|Soarele și Luna|Moldavien|18|e",
 "2023|Blanka|Solo|Polen|19|ke",
-"2023|Remo Forrer|Watergun|Schweiz|20|k",
+"2023|Remo Forrer|Watergun|Schweiz|20|kf",
 "2023|Joker Out|Carpe Diem|Slovenien|21|ke",
 "2023|Albina & Familja Kelmendi|Duje|Albanien|22|",
 "2023|Mimicat|Ai Coração|Portugal|23|",
@@ -1799,7 +1800,7 @@ const SONGS=[
 "2023|Piqued Jacks|Like An Animal|San Marino|0|",
 "2024|Nemo|The Code|Schweiz|1|k",
 "2024|Baby Lasagna|Rim Tim Tagi Dim|Kroatien|2|ke",
-"2024|alyona alyona & Jerry Heil|Teresa & Maria|Ukraina|3|ke",
+"2024|alyona alyona & Jerry Heil|Teresa & Maria|Ukraina|3|kef",
 "2024|Slimane|Mon amour|Frankrike|4|k",
 "2024|Eden Golan|Hurricane|Israel|5|k",
 "2024|Bambie Thug|Doomsday Blue|Irland|6|ke",
@@ -1808,7 +1809,7 @@ const SONGS=[
 "2024|Marcus & Martinus|Unforgettable|Sverige|9|k",
 "2024|Iolanda|Grito|Portugal|10|",
 "2024|Marina Satti|Zari|Grekland|11|k",
-"2024|Isaak|Always on the Run|Tyskland|12|k",
+"2024|Isaak|Always on the Run|Tyskland|12|kf",
 "2024|Tali|Fighter|Luxemburg|13|",
 "2024|Silvester Belt|Luktelk|Litauen|14|k",
 "2024|Silia Kapsis|Liar|Cypern|15|",
@@ -1825,7 +1826,7 @@ const SONGS=[
 "2024|Besa|Titan|Albanien|0|",
 "2024|Electric Fields|One Milkali (One Blood)|Australien|0|",
 "2024|Fahree & Ilkin Dovlatov|Özünlə apar|Azerbajdzjan|0|",
-"2024|Mustii|Before the Party's Over|Belgien|0|",
+"2024|Mustii|Before the Party's Over|Belgien|0|f",
 "2024|Aiko|Pedestal|Tjeckien|0|",
 "2024|Saba|Sand|Danmark|0|",
 "2024|Hera Björk|Scared of Heights|Island|0|",
@@ -1837,7 +1838,7 @@ const SONGS=[
 "2025|JJ|Wasted Love|Österrike|1|k",
 "2025|Yuval Raphael|New Day Will Rise|Israel|2|",
 "2025|Tommy Cash|Espresso Macchiato|Estland|3|ke",
-"2025|KAJ|Bara bada bastu|Sverige|4|ke",
+"2025|KAJ|Bara bada bastu|Sverige|4|kef",
 "2025|Lucio Corsi|Volevo essere un duro|Italien|5|k",
 "2025|Klavdia|Asteromata|Grekland|6|",
 "2025|Louane|Maman|Frankrike|7|k",
@@ -1845,13 +1846,13 @@ const SONGS=[
 "2025|Ziferblat|Bird of Pray|Ukraina|9|",
 "2025|Zoë Më|Voyage|Schweiz|10|",
 "2025|Erika Vikman|Ich komme|Finland|11|ke",
-"2025|Claude|C'est la vie|Nederländerna|12|k",
+"2025|Claude|C'est la vie|Nederländerna|12|kf",
 "2025|Tautumeitas|Bur man laimi|Lettland|13|",
 "2025|Justyna Steczkowska|Gaja|Polen|14|",
 "2025|Abor & Tynna|Baller|Tyskland|15|k",
 "2025|Katarsis|Tavo akys|Litauen|16|",
 "2025|Miriana Conte|Serving|Malta|17|",
-"2025|Kyle Alessandro|Lighter|Norge|18|k",
+"2025|Kyle Alessandro|Lighter|Norge|18|kf",
 "2025|Remember Monday|What the Hell Just Happened?|Storbritannien|19|",
 "2025|Parg|Survivor|Armenien|20|",
 "2025|Napa|Deslocado|Portugal|21|k",
@@ -1877,7 +1878,7 @@ const SONGS=[
 "2026|Delta Goodrem|Eclipse|Australien|4|",
 "2026|Sal Da Vinci|Per sempre sì|Italien|5|k",
 "2026|Linda Lampenius & Pete Parkkonen|Liekinheitin|Finland|6|ke",
-"2026|Søren Torpegaard Lund|Før vi går hjem|Danmark|7|e",
+"2026|Søren Torpegaard Lund|Før vi går hjem|Danmark|7|ef",
 "2026|Satoshi|Viva, Moldova!|Moldavien|8|e",
 "2026|Leléka|Ridnym|Ukraina|9|",
 "2026|Akylas|Ferto|Grekland|10|",
@@ -1893,7 +1894,7 @@ const SONGS=[
 "2026|Felicia|My System|Sverige|20|k",
 "2026|Essyla|Dancing on the Ice|Belgien|21|",
 "2026|Lion Ceccah|Sólo quiero más|Litauen|22|",
-"2026|Sarah Engels|Fire|Tyskland|23|",
+"2026|Sarah Engels|Fire|Tyskland|23|f",
 "2026|Cosmó|Tanzschein|Österrike|24|",
 "2026|Look Mum No Computer|Eins, Zwei, Drei|Storbritannien|25|e",
 "2026|Vanilla Ninja|Too Epic to Be True|Estland|0|",
@@ -1984,7 +1985,7 @@ const put=(p,id,body)=>api('/me/player/'+p+(id?'?device_id='+encodeURIComponent(
 const run=async f=>{if(busy)return;busy=true;note='';render();try{await f()}catch(e){note=MSG[e.code]||`Något gick fel (${e.code||e.message}). Försök igen.`}busy=false;render()};
 const hush=()=>{if(playing){playing=false;put('pause').catch(()=>{})}};
 const startSdk=()=>{if(sdk||!tok||/iPhone|iPad|Android/i.test(navigator.userAgent))return;sdk=1;
-  window.onSpotifyWebPlaybackSDKReady=()=>{sdk=new Spotify.Player({name:'Good evening Europe',volume:.8,enableMediaSession:false,getOAuthToken:f=>token().then(f).catch(()=>{})});sdk.addListener('ready',e=>{sdkId=e.device_id;if(host()&&S.ph=='lobby')render()});sdk.addListener('autoplay_failed',()=>{sdkBad=true});for(const k of['initialization_error','authentication_error','account_error'])sdk.addListener(k,()=>{sdkBad=true;sdkId=null});sdk.addListener('not_ready',()=>{sdkId=null});sdk.connect()};
+  window.onSpotifyWebPlaybackSDKReady=()=>{sdk=new Spotify.Player({name:'Good evening Europe!',volume:.8,enableMediaSession:false,getOAuthToken:f=>token().then(f).catch(()=>{})});sdk.addListener('ready',e=>{sdkId=e.device_id;if(host()&&S.ph=='lobby')render()});sdk.addListener('autoplay_failed',()=>{sdkBad=true});for(const k of['initialization_error','authentication_error','account_error'])sdk.addListener(k,()=>{sdkBad=true;sdkId=null});sdk.addListener('not_ready',()=>{sdkId=null});sdk.connect()};
   const x=document.createElement('script');x.src='https://sdk.scdn.co/spotify-player.js';document.body.append(x)};
 // Valda årsgrupper; tom lista betyder alla år
 const eras=()=>[].concat(S.era).filter(k=>ERA[k]);
@@ -2016,7 +2017,7 @@ const easy=()=>S.lvl=='easy';
 const wins=()=>S.mix=='win';
 const Q=()=>FR.filter(f=>easy()?f[0]==1||f[0]==2:f[0]!=3||!wins());
 const QS=()=>wins()?'år, artist, låt och land':'år, artist, låt, land och placering',QN=()=>wins()?'fyra':'fem';
-const QUICK=6; // sju kort: startkortet och sex rätt placerade
+const CARDS={4:5,6:7}; // korta spel: så många kort, startkortet inräknat, för så många poäng
 const won=()=>Q().every(f=>S.bon.includes(f[0]));
 const extra=()=>easy()?0:S.bon.length/2;
 const toks=p=>{const k=p.k||0;return k+(k==1?' token':' tokens')};
@@ -2024,15 +2025,20 @@ const said=i=>String((S.ans||{})[i]||'').trim();
 const grade=c=>Q().map(f=>f[0]).filter(i=>said(i)&&CHECK[i](said(i),c));
 const left=()=>{const e=Q().filter(f=>!said(f[0])).map(f=>f[1].toLowerCase());return e.length?'Inte ifyllt: '+e.join(', ')+'.':'Alla svar är ifyllda.'};
 const ok=(t,i,y)=>(i==0||by[t[i-1]].y<=y)&&(i==t.length||by[t[i]].y>=y);
-let lockT=0;
-const draw=()=>{S.on=false;S.q=(S.q||0)+1; // nytt kort; slängda kort blandas om när leken tar slut
+// Låten startar själv efter fem sekunder om ingen har tryckt på Spela låt
+const COUNT=5;let armed=false,cdN=0,cdI=0;
+const stopCd=()=>{armed=false;clearInterval(cdI)};
+const paint=()=>document.querySelectorAll('.cd').forEach(e=>e.textContent=Math.max(0,cdN));
+const arm=()=>{armed=true;cdN=COUNT;clearInterval(cdI);cdI=setInterval(()=>{if(S.ph!='play'||S.on||(client()?!S.cd:!armed)||note&&!client())return stopCd();if(busy||document.hidden&&!client())return;cdN--;if(cdN<=0){clearInterval(cdI);if(!client())A.play();else paint()}else paint()},1000)};
+const count=()=>(client()?S.cd:armed)&&!S.on&&!busy?`<p class="count">Låten startar om <b class="cd">${Math.max(0,cdN)}</b></p>`:'';
+const draw=()=>{S.fl=null;arm();S.on=false;S.q=(S.q||0)+1; // nytt kort; slängda kort blandas om när leken tar slut
   if(!S.deck.length){const used=new Set(S.pl.flatMap(p=>p.t));used.add(S.cur);S.deck=shuf(pool().map(c=>c.id).filter(k=>!used.has(k)))}
-  S.cur=S.deck.pop()||null;S.pick=null;S.bon=[];S.ans={};S.br=null;S.lock=false;S.no=[];clearTimeout(lockT);if(!S.cur)S.ph='end'};
+  S.cur=S.deck.pop()||null;S.pick=null;S.bon=[];S.ans={};S.br=null;S.late=null;if(!S.cur)S.ph='end'};
 const mini=(c,n)=>`<div class="mini${n?' new':''}"><span class="year">${c.y}</span><span><b>${esc(c.s)}</b>${esc(c.a)}, ${c.l}. ${ord(c.p)}</span></div>`;
 const opts=(o,k)=>Object.entries(o).map(([v,x])=>`<button data-a="set" data-k="${k}" data-v="${v}" aria-pressed="${S[k]==v}">${x[0]}</button>`).join('');
 const pt=n=>String(n).replace('.',',').replace('-','−')+' poäng',up=n=>String(n||0).replace('.',',').replace('-','−')+' utslagspoäng';
 const last=()=>S.turn==S.pl.length-1&&S.pl.some(p=>p.b>=S.goal);
-const score=()=>`<div class="score">${S.pl.map((p,i)=>`<div class="${i==S.turn&&S.ph!='end'?'on':''}"><b>${esc(p.n)}${i==S.turn&&S.ph!='end'?' <i>✦</i>':''}</b><span class="pts">${pt(p.b)}</span>${easy()?'<br>':`<span class="ut">${up(p.u)}</span>`}${S.goal==QUICK?`${p.t.length} av 7 kort`:`Mål: ${S.goal}, ${p.t.length} kort`}<br>${toks(p)}</div>`).join('')}</div>`;
+const score=()=>`<div class="score">${S.pl.map((p,i)=>`<div class="${i==S.turn&&S.ph!='end'?'on':''}"><b>${esc(p.n)}${i==S.turn&&S.ph!='end'?' <i>✦</i>':''}</b><span class="pts">${pt(p.b)}</span>${easy()?'<br>':`<span class="ut">${up(p.u)}</span>`}${CARDS[S.goal]?`${p.t.length} av ${CARDS[S.goal]} kort`:`Mål: ${S.goal}, ${p.t.length} kort`}<br>${toks(p)}</div>`).join('')}</div>`;
 const quitB=()=>client()?'<button data-a="leave">Lämna rummet</button>':`<button data-a="quit">${quit?'Tryck igen för att avsluta spelet':'Avsluta spelet'}</button>`;
 
 // ---------- Glitter ----------
@@ -2049,15 +2055,15 @@ const bits=HUES.map(k=>['star','dot','bar'].map(f=>{const c=document.createEleme
 const fit=()=>{const w=bgC.clientWidth,q=bgC.clientHeight;if(w==W&&q==H)return;W=w;H=q;for(const c of[bgC,fxC]){c.width=W*DPR;c.height=H*DPR;c.getContext('2d').setTransform(DPR,0,0,DPR,0,0)}
   dots=Array.from({length:Math.min(150,Math.round(W*H/4200))},()=>{const s=Math.random()<.16;return{x:rnd(0,W),y:rnd(0,H),r:s?rnd(9,20):rnd(3,8),b:bits[one([0,0,1,3,4])][s?0:1],p:rnd(0,7),v:rnd(.35,1.1),dx:rnd(-3,3),dy:rnd(-5,-1)}});sky(0)};
 const sky=t=>{bgX.clearRect(0,0,W,H);for(const d of dots){const s=Math.sin(d.p+t*d.v),a=CALM?.45:.12+.88*Math.pow((s+1)/2,2),x=((d.x+d.dx*t)%W+W)%W,y=((d.y+d.dy*t)%H+H)%H,z=d.r*(.8+.35*a);bgX.globalAlpha=a;bgX.drawImage(d.b,x-z,y-z,z*2,z*2)}bgX.globalAlpha=1};
-let bits2=[],fxOn=false,fxT=0,party=0,nextF=0,nextK=0,lastSky=0,cap=2400;
+let heat=1,bits2=[],fxOn=false,fxT=0,party=0,nextF=0,nextK=0,lastSky=0,cap=2400;
 const put1=(x,y,a,v,o={})=>{if(bits2.length<cap)bits2.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,g:o.g??420,d:o.d??1.5,l:0,m:o.m??rnd(1.1,2.2),z:o.z??rnd(5,15),b:bits[one(o.h||[0,1,2,3,4,5])][one([0,0,1,2,2])],r:rnd(0,7),s:rnd(-7,7),f:rnd(5,11),p:rnd(0,7)})};
 const burst=(x,y,n,v,o)=>{for(let i=0;i<n;i++)put1(x,y,rnd(0,Math.PI*2),v*Math.sqrt(Math.random())*rnd(.6,1.15),o);run2()};
 const cannon=(left,n)=>{for(let i=0;i<n;i++)put1(left?-5:W+5,H*rnd(.75,.95),left?rnd(-1.35,-.75):Math.PI+rnd(.75,1.35),rnd(.8,1.7)*Math.min(H,1100),{g:560,d:1.1,m:rnd(2,3.6),z:rnd(7,19)});run2()};
 const run2=()=>{if(!fxOn&&!CALM){fxOn=true;fxT=performance.now();requestAnimationFrame(fx)}};
 const fx=n=>{if(n-fxT>30&&cap>700)cap-=20; // färre bitar om telefonen inte hinner med
   const dt=Math.min(.04,(n-fxT)/1000);fxT=n;
-  if(party){const wild=n-party<12000;for(let i=0;i<(wild?9:5);i++)put1(rnd(0,W),-15,rnd(1,2.1),rnd(120,420),{g:210,d:.45,m:rnd(3,5),z:rnd(8,24)});
-    if(n>nextF){nextF=n+(wild?260:620);burst(rnd(.08,.92)*W,rnd(.08,.7)*H,wild?95:60,rnd(420,820),{h:one([[0,1,2],[0,3,4],[5,5,0],[1,3,5]]),g:260,d:1.9})}
+  if(party){const wild=n-party<12000;for(let i=0;i<(wild?9:5)*heat;i++)put1(rnd(0,W),-15,rnd(1,2.1),rnd(120,420),{g:210,d:.45,m:rnd(3,5),z:rnd(8,24)});
+    if(n>nextF){nextF=n+(wild?260:620)/Math.sqrt(heat);burst(rnd(.08,.92)*W,rnd(.08,.7)*H,wild?95:60,rnd(420,820),{h:one([[0,1,2],[0,3,4],[5,5,0],[1,3,5]]),g:260,d:1.9})}
     if(n>nextK){nextK=n+(wild?700:2200);cannon(true,45);cannon(false,45)}}
   fxX.clearRect(0,0,W,H);bits2=bits2.filter(q=>(q.l+=dt)<q.m&&q.y<H+40);
   for(const q of bits2){const k=Math.exp(-q.d*dt);q.vx*=k;q.vy=q.vy*k+q.g*dt;q.x+=q.vx*dt;q.y+=q.vy*dt;q.r+=q.s*dt;const e=1-q.l/q.m;
@@ -2067,7 +2073,7 @@ const fx=n=>{if(n-fxT>30&&cap>700)cap-=20; // färre bitar om telefonen inte hin
 const cheer=()=>{const b=$('.big');if(!b||CALM)return;const n=S.bon.length*(easy()?2:1),lvl=(S.hit?1:0)+n;if(!lvl)return;const q=b.getBoundingClientRect(),x=q.left+q.width/2,y=q.top+q.height*.4;
   burst(x,y,60+lvl*32,330+lvl*80);for(let i=1;i<lvl;i++)setTimeout(()=>{if(S.ph=='reveal')burst(q.left+rnd(.05,.95)*q.width,q.top+rnd(.05,.9)*q.height,35+lvl*9,240+lvl*55)},i*190);
   if(won())setTimeout(()=>{if(S.ph=='reveal'){cannon(true,70);cannon(false,70)}},350)};
-const mood=()=>{const e=S.ph=='end';if(e&&!party&&!CALM){party=performance.now();nextF=nextK=0;run2()}else if(!e&&party){party=0;bits2=[]}};
+const mood=()=>{const e=S.ph=='end';if(e&&!party&&!CALM){party=performance.now();nextF=nextK=0;run2()}else if(!e&&party){party=0;bits2=[];heat=1}};
 addEventListener('resize',fit);fit();
 if(!CALM)requestAnimationFrame(function f(n){if(n-lastSky>40){lastSky=n;sky(n/1000)}requestAnimationFrame(f)});
 
@@ -2078,13 +2084,13 @@ const newId=n=>[...crypto.getRandomValues(new Uint8Array(n))].map(x=>'ABCDEFGHJK
 let net=ROOMS?store('net'):null,myId=store('id');if(!myId){myId=newId(12);store('id',myId)}
 const ui={code:'',name:store('name')||''};let live=null,offline=false,sent='',lastPub='',pubbing=false,seen=new Set(),awake=null;
 const client=()=>net?.role=='gast',host=()=>net?.role=='host';
-const setNet=n=>{net=n;store('net',n);lastPub='';sent='';offline=false;live?.close();live=null};
+const setNet=n=>{ui.first=true;net=n;store('net',n);lastPub='';sent='';offline=false;live?.close();live=null};
 const me=()=>!net?S.turn:(S.pl||[]).findIndex(p=>p.id==myId);
 const mine=()=>me()==S.turn,ctl=()=>!client()||mine();
 const ref=(p,c)=>`${DB}/rooms/${c||net.code}${p}.json`;
 const send=async(p,m,d)=>{const q=await fetch(p,{method:m,...(d===undefined?{}:{body:JSON.stringify(d)})});if(!q.ok)throw new Error(q.status);return q.json().catch(()=>null)};
 // Det de andra får se. Kortet skickas först när det är vänt.
-const view=()=>{const o={};for(const k of['ph','on','lvl','goal','mix','turn','q','pl','ppl','hit','bon'])if(S[k]!==undefined)o[k]=S[k];if(S.ph=='reveal'){o.cur=S.cur;o.ans=S.ans;o.br=S.br}else{if(S.br)o.br={i:S.br.i,done:S.br.done};if(S.lock){o.lock=true;o.no=S.no}}return o};
+const view=()=>{const o={};for(const k of['ph','on','lvl','goal','mix','turn','q','pl','ppl','hit','bon'])if(S[k]!==undefined)o[k]=S[k];if(S.ph=='end')o.boom=S.boom||0;if(S.ph=='reveal'){o.cur=S.cur;o.ans=S.ans;o.br=S.br;o.late=S.late}else if(S.br)o.br={i:S.br.i,done:S.br.done};if(S.ph=='play'){if(S.fl)o.fl=S.fl;if(armed&&!S.on)o.cd=1}return o};
 const publish=async()=>{if(!host()||pubbing)return;const j=JSON.stringify(view());if(j==lastPub)return;pubbing=true;const c=net.code;
   try{await send(ref('/state'),'PUT',{j});if(host()&&net.code==c)lastPub=j;if(offline){offline=false;banner()}pubbing=false;publish()}catch{pubbing=false;offline=true;banner();setTimeout(publish,2500)}};
 const banner=()=>{let b=$('#net');if(!b){b=document.createElement('div');b.id='net';b.setAttribute('role','status');document.body.append(b)}b.textContent=offline&&net?'Tappade kontakten med rummet. Försöker igen …':'';b.hidden=!b.textContent};
@@ -2100,16 +2106,20 @@ const got=(k,d)=>{if(seen.has(k)||!d?.j)return;seen.add(k);send(ref('/in/'+k),'D
     if(same)same.id=id;else if(S.ph=='lobby'&&L.length<12)L.push({id,n});else return;return render()}
   if(m.a=='leave'){if(S.ph=='lobby'){S.ppl=S.ppl.filter(p=>p.id!=id);render()}return}
   const w=(S.pl||[]).findIndex(p=>p.id==id);if(w>=0&&m.q==S.q&&!easy()){
-    if(S.ph=='play'&&S.on&&w!=S.turn){if(m.a=='claim'&&!S.br){S.br={i:w,done:false,ans:{},at:Date.now()};render();return hold()}
-      if(m.a=='pass'&&S.lock&&!S.br)return pass(id);if(S.br?.i==w&&!S.br.done){if(m.a=='unclaim'){S.br=null;if(S.lock)return pass(id);return render()}if(m.a=='brill'&&bSet(m.ans)){render();return hold()}}}
+    if(S.ph=='play'&&S.on&&w!=S.turn){if(m.a=='claim'&&!S.br){S.br={i:w,done:false,ans:{}};return render()}if(S.br?.i==w&&!S.br.done){if(m.a=='unclaim'){S.br=null;return render()}if(m.a=='brill'&&bSet(m.ans))return render()}}
     if(S.ph=='reveal'&&m.a=='brt'&&S.br?.done&&(w==S.turn||w==S.br.i))return A.brt(0,m.v)}
+  if(m.a=='boom'&&S.ph=='end'&&champs().some(p=>p.id==id))return boom(Math.max(1,Math.min(20,m.n|0)));
   if(!S.pl||S.pl[S.turn]?.id!=id||m.q!=S.q)return;
-  if(S.ph=='play'&&S.on&&!busy&&!S.lock){const t=S.pl[S.turn].t;
-    if(m.a=='flip'&&Number.isInteger(m.pick)&&m.pick>=0&&m.pick<=t.length){S.pick=m.pick;S.ans={};for(const f of FR)S.ans[f[0]]=String(m.ans?.[f[0]]||'').slice(0,60);lockIn()}else if(m.a=='swap')A.swap()}
+  if(S.ph=='play'&&S.on&&!busy){const t=S.pl[S.turn].t;
+    if(m.a=='flip'&&Number.isInteger(m.pick)&&m.pick>=0&&m.pick<=t.length){S.pick=m.pick;S.ans={};for(const f of FR)S.ans[f[0]]=String(m.ans?.[f[0]]||'').slice(0,60);reveal()}else if(m.a=='swap')A.swap()}
   else if(S.ph=='reveal'){if(m.a=='bon'&&Q().some(f=>f[0]==m.v))A.bon(0,m.v);else if(m.a=='next')A.next()}};
 // De andra visar det spelledaren skickar
-const shown=d=>{if(!d?.j){const c=net.code;setNet(null);S={...fresh(),ph:'join'};note=`Rummet ${c} är stängt.`;return render(1)}
-  const v=JSON.parse(d.j),was=S.ph,keep=v.ph=='play'&&was=='play'&&v.q==S.q?{ans:S.ans,pick:S.pick}:{ans:{},pick:null},fresh2=v.ph!=was||v.q!=S.q;sent='';
+const shown=(d,sure)=>{clearTimeout(ui.gone);if(!d?.j&&!sure){ui.gone=setTimeout(()=>{if(client())send(ref('/state'),'GET').then(x=>{if(client())shown(x,true)}).catch(()=>shown(null))},2500);return}
+  if(!d?.j){const c=net.code;setNet(null);S={...fresh(),ph:'join'};note=`Rummet ${c} är stängt.`;return render(1)}
+  const v=JSON.parse(d.j),was=S.ph;if(ui.first){ui.first=false;ui.fl=v.q}
+  if(v.ph=='end'){const {boom:n=0,...x}=v,k=JSON.stringify(x);if(was=='end'&&ui.end==k){const m=n-(S.boom||0);S.boom=n;if(m>0)boomFx(m);return}ui.end=k}
+  if(v.cd&&!v.on&&(v.q!=S.q||!S.cd))arm();
+  const keep=v.ph=='play'&&was=='play'&&v.q==S.q?{ans:S.ans,pick:S.pick}:{ans:{},pick:null},fresh2=v.ph!=was||v.q!=S.q;sent='';
   S={...fresh(),bon:[],...keep,...v};S.anim=was=='play'&&v.ph=='reveal';note='';render(fresh2);if(S.anim)cheer();S.anim=false};
 const tell=(a,o={})=>{if(sent)return;sent=a;note='';render();send(ref('/in'),'POST',{j:JSON.stringify({a,id:myId,q:S.q,...o})}).then(()=>setTimeout(()=>{if(sent==a){sent='';render()}},6000)).catch(()=>{sent='';note='Det gick inte att skicka. Kontrollera internet och försök igen.';render()})};
 const link=()=>HOME+'?rum='+net.code;
@@ -2128,16 +2138,6 @@ const qr=s=>{const d=new TextEncoder().encode(s),v=[0,17,32,53,78,106].findIndex
   let p='';M.forEach((a,y)=>a.forEach((b,x)=>{if(b)p+=`M${x+4} ${y+4}h1v1h-1z`}));return `<svg class="qr" viewBox="0 0 ${n+8} ${n+8}" role="img" aria-label="QR-kod till rummet"><rect width="100%" height="100%" fill="#fff"/><path d="${p}" fill="#0f0b30"/></svg>`};
 const joinBox=()=>`<div class="ans"><label>Rumskod<input id="jc" data-u="code" maxlength="5" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" value="${esc(ui.code)}"></label><label>Ditt namn<input id="jn" data-u="name" maxlength="20" autocomplete="off" value="${esc(ui.name)}"></label></div><button class="main" data-a="join" ${busy?'disabled':''}>${busy?'Ansluter …':'Gå med'}</button>`;
 // ---------- Briljera ----------
-// Vänd kortet låser svaret. Sedan får de andra tid att briljera innan kortet vänds.
-const WAIT=12000,SLOW=45000;
-const others=()=>S.pl.filter((p,i)=>i!=S.turn);
-const force=()=>S.lock&&S.br&&!S.br.done&&!client()&&net&&Date.now()-(S.br.at||0)>=SLOW;
-const hold=()=>{clearTimeout(lockT);if(!S.lock||client()||S.ph!='play')return;
-  if(S.br){if(S.br.done)reveal();else if(net)lockT=setTimeout(render,Math.max(0,SLOW+50-(Date.now()-(S.br.at||0))));return}
-  if(!net)return;if(others().every(p=>S.no.includes(p.id)))return reveal();lockT=setTimeout(()=>{if(S.lock&&!S.br&&S.ph=='play')reveal()},WAIT)};
-const lockIn=()=>{if(S.pick==null||!S.on||S.lock)return;if(easy()||S.br?.done)return reveal();S.lock=true;S.no=[];if(S.br)S.br.at=Date.now();render(1);hold()};
-const pass=id=>{if(!S.no.includes(id))S.no.push(id);render();hold()};
-const bar=()=>{const k=S.q+'/'+(S.no||[]).length;if(ui.lk!=k){ui.lk=k;ui.lt=Date.now()}return `<div class="bar"><i style="animation-duration:${WAIT}ms;animation-delay:${ui.lt-Date.now()}ms"></i></div>`};
 const draft=()=>{if(ui.bq!=S.q){ui.bq=S.q;ui.ba={};ui.choose=false;ui.empty=false}return ui.ba};
 const wrote=(a,i)=>String((a||{})[i]||'').trim();
 const tidy=a=>{const o={};for(const f of Q()){const t=wrote(a,f[0]).slice(0,60);if(t)o[f[0]]=t}return o};
@@ -2146,23 +2146,30 @@ const bRows=()=>Q().filter(f=>wrote(S.br?.ans,f[0]));
 // Rätt ger en halv poäng om den som hade turen missade, fel kostar en hel, tomt räknas inte
 const bVal=i=>!S.br.ok.includes(i)?-1:S.bon.includes(i)?0:.5;
 const settle=()=>{if(!S.br?.done)return;const n=bRows().reduce((s,f)=>s+bVal(f[0]),0);{const q=S.pl[S.br.i];q.u=(q.u||0)+n-(S.br.pts||0)}S.br.pts=n};
-const judge=c=>{if(!S.br?.done){S.br=null;return}S.br.ok=bRows().map(f=>f[0]).filter(i=>CHECK[i](wrote(S.br.ans,i),c));S.br.pts=0;settle()};
+const judge=c=>{if(!S.br?.done){S.late=S.br?S.pl[S.br.i].n:null;S.br=null;return}S.br.ok=bRows().map(f=>f[0]).filter(i=>CHECK[i](wrote(S.br.ans,i),c));S.br.pts=0;settle()};
 const bCtl=()=>ctl()||S.br?.i==me();
 const brill=()=>{if(easy()||!S.on||busy)return '';const a=draft(),w=S.br,n=w&&esc(S.pl[w.i].n),T=esc(S.pl[S.turn].n);
   if(w?.done)return `<p class="brl" role="status">✦ ${n} har briljerat ✦</p>`;
-  if(w&&(!net||w.i==me()))return `<div class="ask brill"><b>✦ ${n} briljerar</b><p>Rätt ger ½ utslagspoäng, men bara om ${T} missar samma sak. Fel ger −1. Tom ruta räknas inte.</p><div class="ans">${Q().map(([i,x,o])=>`<label>${x}<input id="b${i}" data-b="${i}" ${o} maxlength="60" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" value="${esc(a[i]||'')}"></label>`).join('')}</div>${ui.empty?'<p role="status"><b>Fyll i minst en ruta först.</b></p>':''}<div class="row"><button class="go" data-a="bhand" ${sent?'disabled':''}>Lämna in</button><button data-a="bundo" ${sent?'disabled':''}>Ångra</button></div><p>Ta den tid du behöver. Kortet vänds först när du har lämnat in.</p></div>`;
-  if(w)return `<p class="brl" role="status">✦ ${n} briljerar …</p>${S.lock?`<p class="sum">Kortet vänds när ${n} har lämnat in.</p>`:''}${force()?'<button data-a="force">Vänta inte längre, vänd kortet</button>':''}`;
-  if(S.lock&&!ui.choose){const go=`<div class="row"><button class="go" data-a="brill" ${sent?'disabled':''}>✦ Briljera</button><button data-a="pass" ${sent?'disabled':''}>${net?'Nej tack':'Nej, vänd kortet'}</button></div>`;
-    if(!net)return `<div class="ask brill"><b>${T} har svarat. Vill någon briljera?</b>${go}</div>`;
-    if(me()>=0&&!mine()&&!S.no.includes(myId))return `<div class="ask brill"><b>${T} har svarat. Vill du briljera?</b>${bar()}${go}</div>`;
-    return `<div class="ask brill"><b>${mine()?'Ditt svar är låst':T+' har svarat'}</b><p>Väntar på om någon vill briljera.</p>${bar()}</div>`}
+  if(w&&(!net||w.i==me()))return `<div class="ask brill"><b>✦ ${n} briljerar</b><p>Rätt ger ½ utslagspoäng, men bara om ${T} missar samma sak. Fel ger −1. Tom ruta räknas inte.</p><div class="ans">${Q().map(([i,x,o])=>`<label>${x}<input id="b${i}" data-b="${i}" ${o} maxlength="60" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" value="${esc(a[i]||'')}"></label>`).join('')}</div>${ui.empty?'<p role="status"><b>Fyll i minst en ruta först.</b></p>':''}<div class="row"><button class="go" data-a="bhand" ${sent?'disabled':''}>Lämna in</button><button data-a="bundo" ${sent?'disabled':''}>Ångra</button></div><p>${net?`Skynda dig! När ${T} vänder kortet är det för sent.`:`Sedan får ${T} svara.`}</p></div>`;
+  if(w)return `<p class="brl" role="status">✦ ${n} briljerar …</p>`;
   if(net&&(me()<0||mine()))return '';
   if(ui.choose)return `<div class="ask brill"><b>Vem vill briljera?</b><div class="row">${S.pl.map((p,i)=>i==S.turn?'':`<button data-a="brill" data-v="${i}">${esc(p.n)}</button>`).join('')}</div></div>`;
   return `<button class="go" data-a="brill" ${sent?'disabled':''}>✦ Briljera</button>`};
-const brilled=()=>{const w=S.br;if(!w?.done)return '';const n=esc(S.pl[w.i].n),T=esc(S.pl[S.turn].n);return `<fieldset><legend>✦ ${n} briljerade${bCtl()?'. Tryck på ett svar för att ändra':''}</legend><div class="res">${bRows().map(([i,x])=>{const k=w.ok.includes(i),v=bVal(i);return `<button data-a="brt" data-v="${i}" ${bCtl()&&!sent?'':'disabled'} aria-pressed="${k}"><span>${x}<b>${esc(wrote(w.ans,i))}</b></span><span>${v>0?'✓ ½ p':k?'✓ 0 p, '+T+' hade också rätt':'✗ −1 p'}</span></button>`}).join('')}</div><p class="sum">${n} får <b>${up(w.pts)}</b></p></fieldset>`};
+const brilled=()=>{const w=S.br;if(!w?.done)return S.late?`<p class="brl">${esc(S.late)} hann inte lämna in sin briljering. Det ger inga minuspoäng.</p>`:'';const n=esc(S.pl[w.i].n),T=esc(S.pl[S.turn].n);return `<fieldset><legend>✦ ${n} briljerade${bCtl()?'. Tryck på ett svar för att ändra':''}</legend><div class="res">${bRows().map(([i,x])=>{const k=w.ok.includes(i),v=bVal(i);return `<button data-a="brt" data-v="${i}" ${bCtl()&&!sent?'':'disabled'} aria-pressed="${k}"><span>${x}<b>${esc(wrote(w.ans,i))}</b></span><span>${v>0?'✓ ½ p':k?'✓ 0 p, '+T+' hade också rätt':'✗ −1 p'}</span></button>`}).join('')}</div><p class="sum">${n} får <b>${up(w.pts)}</b></p></fieldset>`};
 const speakers=()=>!spk?`<button data-a="spk" ${busy?'disabled':''}>Var ska musiken spelas?</button>`:`<div class="spk"><b>Var ska musiken spelas?</b>${spk.map(x=>`<button data-a="spkset" data-v="${esc(x.id)}" aria-pressed="${store('dev')==x.id}">${esc(x.n)}</button>`).join('')||'<p>Hittar ingen enhet. Öppna Spotify på den enhet som ska spela och tryck på Sök igen.</p>'}<button data-a="spk">Sök igen</button></div>`;
+const toast=t=>{let b=$('#toast');b?.remove();b=document.createElement('div');b.id='toast';b.setAttribute('role','alert');const i=document.createElement('div');i.innerHTML='<b>Ny låt!</b>';const p=document.createElement('span');p.textContent=t;i.append(p);b.append(i);b.onclick=()=>b.remove();document.body.append(b);setTimeout(()=>b.remove(),3500)};
+const news=()=>{if(S.ph=='play'&&S.fl&&ui.fl!=S.q){ui.fl=S.q;toast(S.fl)}};
+// Vinnaren kan trycka fram mer glitter hos alla
+const champs=()=>{const m=Math.max(...S.pl.map(p=>p.b)),e=S.pl.filter(p=>p.b==m);if(easy())return e;const u=Math.max(...e.map(p=>p.u||0));return e.filter(p=>(p.u||0)==u)};
+const canTap=()=>S.ph=='end'&&!CALM&&(!net||champs().some(p=>p.id==myId));
+const boomFx=n=>{if(CALM)return;heat=Math.min(9,1+(S.boom||0)*.2);cap=Math.min(4500,cap+120*n);if(party)party=performance.now();const k=Math.min(n,5);cannon(true,30*k);cannon(false,30*k);for(let i=0;i<k;i++)burst(rnd(.08,.92)*W,rnd(.08,.75)*H,80,rnd(450,850))};
+const boom=n=>{S.boom=(S.boom||0)+n;boomFx(n);save();publish()};
+let taps=0,tapT=0;
+document.addEventListener('pointerdown',e=>{if(!canTap()||e.target.closest?.('button,a,input'))return;burst(e.clientX,e.clientY,110,620);if(!client())return boom(1);taps++;
+  if(!tapT)tapT=setTimeout(()=>{const n=taps;taps=tapT=0;if(client())send(ref('/in'),'POST',{j:JSON.stringify({a:'boom',id:myId,n})}).catch(()=>{})},300)});
+document.addEventListener('copy',e=>{if(!e.target.closest?.('input,code'))e.preventDefault()});
 const V={
-join(){return `<h1>Good evening Europe</h1><div class="ask"><b>Gå med i ett spel</b>${note?`<p id="msg" class="warn" role="status">${esc(note)}</p>`:''}${joinBox()}<p>Du behöver inte Spotify. Låtarna spelas hos spelledaren.</p></div><button data-a="home">Till startsidan</button>`},
+join(){return `<h1>Good evening Europe!</h1><div class="ask"><b>Gå med i ett spel</b>${note?`<p id="msg" class="warn" role="status">${esc(note)}</p>`:''}${joinBox()}<p>Du behöver inte Spotify. Låtarna spelas hos spelledaren.</p></div><button data-a="home">Till startsidan</button>`},
 lobby(){const G=client(),P=S.ppl||[];return `<h1>${G?'Du är med!':'Bjud in de andra'}</h1>
 ${G?`<div class="big"><h2>${esc(P.find(p=>p.id==myId)?.n||ui.name)}</h2><p id="msg" role="status">Väntar på att spelledaren startar spelet.</p></div>`:`<div class="big"><p>Skanna koden med telefonens kamera</p>${qr(link())}<p>eller öppna spelet och skriv rumskoden</p><span class="code">${net.code}</span><button data-a="share">${ui.shared?'Länken är kopierad':'Dela länken'}</button></div>`}
 ${!G&&sdkId?'<p>Musiken spelas här i webbläsaren.</p>':''}
@@ -2170,7 +2177,7 @@ ${!G&&sdkId?'<p>Musiken spelas här i webbläsaren.</p>':''}
 ${G?'<button data-a="leave">Lämna rummet</button>':`${P.some(p=>p.id==myId)?'':`<fieldset><legend>Ska du svara på den här enheten?</legend><div class="pl"><input id="hn" data-u="name" maxlength="20" autocomplete="off" aria-label="Ditt namn" placeholder="Ditt namn" value="${esc(ui.name)}"><button data-a="self">Var med</button></div><p>Svarar du i din egen telefon går du med där i stället.</p></fieldset>`}
 <button class="main" data-a="begin" ${P.length<2?'disabled':''}>${P.length<2?'Minst två behöver vara med':`Starta ${LVL[S.lvl][0]} med ${P.length} spelare`}</button><button data-a="shut">Stäng rummet</button>`}`},
 setup(){const n=pool().length;return `
-<h1>Good evening Europe</h1>
+<h1>Good evening Europe!</h1>
 <p>Tryck på Spela låt, placera den på din tidslinje och vänd kortet.</p>
 ${ROOMS?`<div class="ask"><b>Gå med i ett spel</b>${joinBox()}</div>`:''}
 ${conn()}
@@ -2180,22 +2187,22 @@ ${S.names.length<6?'<button data-a="add">Lägg till spelare</button>':''}</field
 <fieldset><legend>Vilka år? Välj en eller flera</legend><div class="row"><button data-a="era" data-v="all" ${S.mix=='spec'?'disabled':''} aria-pressed="${S.mix!='spec'&&!eras().length}">Alla år</button>${Object.entries(ERA).map(([k,x])=>`<button data-a="era" data-v="${k}" ${S.mix=='spec'?'disabled':''} aria-pressed="${S.mix!='spec'&&eras().includes(k)}">${x[0]}</button>`).join('')}</div></fieldset>
 <fieldset><legend>Vilka låtar?</legend><div class="row">${opts(MIX,'mix')}</div></fieldset>
 ${S.mix=='pop'?'<p>Låtar med minst 25 miljoner spelningar på Spotify (10 miljoner för låtar före 2010), utvalda klassiker, alla vinnare och alla svenska bidrag.</p>':''}${S.mix=='spec'?'<p>Alla bidrag från 1997, 1998 och 1999. Årsvalet ovan används inte här.</p>':''}
-<fieldset><legend>Först till</legend><div class="row">${opts({[QUICK]:['Snabbspel: 7 kort'],10:['10 poäng'],15:['15 poäng'],20:['20 poäng'],30:['30 poäng']},'goal')}</div>${S.goal==QUICK?'<p>Först till sju kort på tidslinjen vinner. Startkortet räknas, så det krävs sex rätt placerade låtar.</p>':''}</fieldset>
+<fieldset><legend>Först till</legend><div class="row">${opts({4:['Supersnabbt: 5 kort'],6:['Snabbspel: 7 kort'],10:['10 poäng'],15:['15 poäng'],20:['20 poäng'],30:['30 poäng']},'goal')}</div>${CARDS[S.goal]?`<p>Först till ${CARDS[S.goal]} kort på tidslinjen vinner. Startkortet räknas, så det krävs ${S.goal} rätt placerade låtar.</p>`:''}</fieldset>
 <button class="main" data-a="start" ${tok?'':'disabled'}>${tok?`Starta med ${n} kort`:'Anslut Spotify först'}</button>
 ${ROOMS?`<button class="main alt" data-a="room" ${busy||!tok?'disabled':''}>${busy?'Skapar rum …':'Spela med egna telefoner'}</button>${tok?'':'<p><b>Anslut Spotify på den här enheten först.</b></p>'}<p>Låtarna spelas från den här enheten, och alla svarar i sin egen telefon. Namnen ovan används inte då.</p>`:''}
-<details><summary>Så spelar ni</summary><ol><li>Alla börjar med ett öppet kort på sin tidslinje.</li><li>Tryck på Spela låt. En slumpad låt startar i Spotify, men spelet visar inte vilken.</li><li>Öppna inte Spotify under rundan, för där syns titeln.</li><li>Välj var låten hör hemma på tidslinjen och vänd kortet. Rätt plats ger kortet och 1 poäng.</li>${easy()?'<li>Skriv låt och land innan du väljer plats om du kan. Båda rätt ger en token, även om låten hamnar fel på tidslinjen.</li>':'<li>Skriv det du vet om '+QS()+' innan du väljer plats. Spelet rättar när kortet vänds, och ni kan ändra om något blev fel.</li>'+(wins()?'':'<li>Särskilda placeringar: skriv ”ej final” om låten inte gick vidare, ”diskad” om den blev diskad, ”inställt” för 2020 och ”hemlig” för 1956, då bara vinnaren blev känd.</li>')+''}${easy()?'':'<li>Bara rätt plats på tidslinjen ger poäng. Exakt rätt '+QS()+' ger en halv utslagspoäng var, även om låten hamnar fel.</li><li>Utslagspoängen räknas för sig. Har två spelare lika många poäng vinner den som har flest utslagspoäng.</li><li>Alla '+QN()+' svar rätt ger också en token.</li><li>Briljera: en av de andra får lämna in egna svar innan kortet vänds. När den som har turen har svarat får de andra chansen, och kortet väntar tills den som briljerar är klar. Rätt ger en halv utslagspoäng, men bara för det som spelaren missade. Fel kostar en hel utslagspoäng, och tomma rutor räknas inte. Bara en person per låt får briljera.</li>'}<li>Med en token kan du byta låt innan du vänder kortet. Använda tokens försvinner, resten sparas till senare rundor.</li><li>När någon når målet spelar ni klart varvet, så att alla får lika många försök. Flest poäng vinner.</li></ol></details>
+<details><summary>Så spelar ni</summary><ol><li>Alla börjar med ett öppet kort på sin tidslinje.</li><li>Tryck på Spela låt. En slumpad låt startar i Spotify, men spelet visar inte vilken.</li><li>Öppna inte Spotify under rundan, för där syns titeln.</li><li>Välj var låten hör hemma på tidslinjen och vänd kortet. Rätt plats ger kortet och 1 poäng.</li>${easy()?'<li>Skriv låt och land innan du väljer plats om du kan. Båda rätt ger en token, även om låten hamnar fel på tidslinjen.</li>':'<li>Skriv det du vet om '+QS()+' innan du väljer plats. Spelet rättar när kortet vänds, och ni kan ändra om något blev fel.</li>'+(wins()?'':'<li>Särskilda placeringar: skriv ”ej final” om låten inte gick vidare, ”diskad” om den blev diskad, ”inställt” för 2020 och ”hemlig” för 1956, då bara vinnaren blev känd.</li>')+''}${easy()?'':'<li>Bara rätt plats på tidslinjen ger poäng. Exakt rätt '+QS()+' ger en halv utslagspoäng var, även om låten hamnar fel.</li><li>Utslagspoängen räknas för sig. Har två spelare lika många poäng vinner den som har flest utslagspoäng.</li><li>Alla '+QN()+' svar rätt ger också en token.</li><li>Briljera: en av de andra får lämna in egna svar innan den som har turen vänder kortet. Sedan är det för sent, och det som inte är inlämnat räknas inte. Rätt ger en halv utslagspoäng, men bara för det som spelaren missade. Fel kostar en hel utslagspoäng, och tomma rutor räknas inte. Bara en person per låt får briljera.</li>'}<li>Med en token kan du byta låt innan du vänder kortet. Använda tokens försvinner, resten sparas till senare rundor.</li><li>När någon når målet spelar ni klart varvet, så att alla får lika många försök. Flest poäng vinner.</li></ol></details>
 <details><summary>Bläddra bland korten (visar svaren)</summary><input id="q" placeholder="Sök år, artist, låt eller land" aria-label="Sök bland korten"><p id="hmsg" role="status">${tok?'Tryck på spelknappen för att lyssna.':'Anslut Spotify för att kunna lyssna på låtarna.'}</p><div id="list">${list('')}</div></details>`},
 play(){const p=S.pl[S.turn],t=p.t;return score()+`
 <div class="big"><h2>${net&&mine()?'Din tur, '+esc(p.n)+'!':esc(p.n)+' gissar'}</h2>
-<p id="msg" role="status" class="${note?'warn':''}">${esc(note||(busy?'Letar upp en låt …':S.lock?'Svaret är låst. Kortet vänds snart.':S.on?!mine()?'Låten spelas. '+p.n+' svarar i sin telefon.':'Låten spelas. Var hör den hemma?':client()?'Väntar på att spelledaren startar låten.':'Ingen ser vilken låt det blir.'))}</p>
-${client()?'':S.on?`<div class="row"><button data-a="pause" ${busy?'disabled':''}>${ic(playing?'M6 4h4v16H6zM14 4h4v16h-4z':'M7 4v16l13-8z')}${playing?'Pausa':'Fortsätt'}</button><button data-a="play" ${busy?'disabled':''}>${ic('M12 5V1L6 6l6 5V7a5.5 5.5 0 1 1-5.5 5.5h-2A7.5 7.5 0 1 0 12 5z')}Från början</button></div>`:`<button class="main" data-a="play" ${busy?'disabled':''}>${busy?'Letar …':'Spela låt'}</button>`}
+<p id="msg" role="status" class="${note?'warn':''}">${esc(note||(busy?'Letar upp en låt …':S.on?!mine()?'Låten spelas. '+p.n+' svarar i sin telefon.':'Låten spelas. Var hör den hemma?':client()?'Väntar på att spelledaren startar låten.':'Ingen ser vilken låt det blir.'))}</p>
+${count()}${client()?'':S.on?`<div class="row"><button data-a="pause" ${busy?'disabled':''}>${ic(playing?'M6 4h4v16H6zM14 4h4v16h-4z':'M7 4v16l13-8z')}${playing?'Pausa':'Fortsätt'}</button><button data-a="play" ${busy?'disabled':''}>${ic('M12 5V1L6 6l6 5V7a5.5 5.5 0 1 1-5.5 5.5h-2A7.5 7.5 0 1 0 12 5z')}Från början</button></div>`:`<button class="main" data-a="play" ${busy?'disabled':''}>${busy?'Letar …':'Spela låt'}</button>`}
 ${note?'<a class="btn" href="https://open.spotify.com/" target="_blank" rel="noopener">Öppna Spotify</a>':''}${client()?'':speakers()}</div>
 ${brill()}
-${S.on&&mine()&&!S.lock&&(net||!S.br||S.br.done)?`<div class="ask"><b>${easy()?'Skriv låt och land. Båda rätt ger en token':'Skriv vad du vet innan du väljer plats'}</b><div class="ans">${Q().map(([i,x,o])=>`<label>${x}<input id="g${i}" data-g="${i}" ${o} maxlength="60" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="next" value="${esc(said(i))}"></label>`).join('')}</div><p>Lämna tomt om du inte vet. Små stavfel gör inget.${easy()?'':' Alla '+QN()+' rätt ger också en token.'}</p></div>`:''}
-<div class="tl"><h2>${mine()&&!S.lock?'Var hör låten hemma?':esc(p.n)+'s tidslinje'}</h2>${mine()&&!S.lock?t.map((k,i)=>gap(t,i)+mini(by[k])).join('')+gap(t,t.length):t.map(k=>mini(by[k])).join('')}</div>
-${S.on&&mine()&&!S.lock?`<p id="left">${left()}</p>`:''}
-${mine()&&!S.lock?`<button class="main" data-a="flip" ${S.pick==null||!net&&S.br&&!S.br.done||!S.on||busy||sent?'disabled':''}>${sent=='flip'?'Skickar …':'Vänd kortet'}</button>`:''}
-<div class="row">${mine()&&!S.lock?`<button data-a="swap" ${!S.on||busy||sent||!(S.pl[S.turn].k>0)?'disabled':''}>Byt låt för 1 token</button>`:''}${client()?'':`<button data-a="miss" ${!S.on||busy||S.lock?'disabled':''}>Fel version? Byt gratis</button>`}${quitB()}</div>${net&&me()<0&&client()?'<p>Spelet har redan börjat, så du tittar på. Var du med förut? Lämna rummet och gå med igen med samma namn.</p>':''}`},
+${S.on&&mine()&&(net||!S.br||S.br.done)?`<div class="ask"><b>${easy()?'Skriv låt och land. Båda rätt ger en token':'Skriv vad du vet innan du väljer plats'}</b><div class="ans">${Q().map(([i,x,o])=>`<label>${x}<input id="g${i}" data-g="${i}" ${o} maxlength="60" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="next" value="${esc(said(i))}"></label>`).join('')}</div><p>Lämna tomt om du inte vet. Små stavfel gör inget.${easy()?'':' Alla '+QN()+' rätt ger också en token.'}</p></div>`:''}
+<div class="tl"><h2>${mine()?'Var hör låten hemma?':esc(p.n)+'s tidslinje'}</h2>${mine()?t.map((k,i)=>gap(t,i)+mini(by[k])).join('')+gap(t,t.length):t.map(k=>mini(by[k])).join('')}</div>
+${S.on&&mine()?`<p id="left">${left()}</p>`:''}
+${mine()?`<button class="main" data-a="flip" ${S.pick==null||!net&&S.br&&!S.br.done||!S.on||busy||sent?'disabled':''}>${sent=='flip'?'Skickar …':'Vänd kortet'}</button>`:''}
+<div class="row">${mine()?`<button data-a="swap" ${!S.on||busy||sent||!(S.pl[S.turn].k>0)?'disabled':''}>Byt låt för 1 token</button>`:''}${client()?'':`<button data-a="miss" ${!S.on||busy?'disabled':''}>Fel version? Byt gratis</button>`}${quitB()}</div>${net&&me()<0&&client()?'<p>Spelet har redan börjat, så du tittar på. Var du med förut? Lämna rummet och gå med igen med samma namn.</p>':''}`},
 reveal(){const p=S.pl[S.turn],c=by[S.cur];return score()+`
 <h2 role="status">${esc(p.n)} ${S.hit?'lade rätt! 1 poäng.':'lade fel den här gången.'}</h2>
 <div class="big${S.anim?' flip':''}"><span class="year">${c.y}</span><span class="song">${esc(c.s)}</span><span>${esc(c.a)}</span><div class="facts"><span>Land<b>${c.l}</b></span><span>Placering<b>${ord(c.p)}</b></span></div>${uris[c.id]?`<a class="btn" href="https://open.spotify.com/track/${esc(uris[c.id].split(':')[2])}" target="_blank" rel="noopener">Visa låten i Spotify</a>`:''}</div>
@@ -2205,7 +2212,7 @@ ${brilled()}
 ${ctl()?`<button class="main" data-a="next" ${sent?'disabled':''}>${last()?'Visa vinnaren':'Nästa: '+esc(S.pl[(S.turn+1)%S.pl.length].n)}</button>`:`<p class="sum">${esc(p.n)} eller spelledaren går vidare.</p>`}
 <div class="tl"><h2>${esc(p.n)}s tidslinje</h2>${p.t.map(k=>mini(by[k],k==S.cur)).join('')}</div>`},
 end(){const top=Math.max(...S.pl.map(p=>p.b)),eq=S.pl.filter(p=>p.b==top),ut=easy()?0:Math.max(...eq.map(p=>p.u||0)),ws=easy()?eq:eq.filter(p=>(p.u||0)==ut),w=ws[0];return `
-<div class="big win"><h1>${ws.length>1?'Oavgjort!':esc(w.n)+' vinner!'}</h1><p>${ws.length>1?ws.map(p=>esc(p.n)).join(' och ')+' fick ':''}${pt(top)}${easy()?'':' och '+up(ut)}</p>${eq.length>ws.length?`<p><b>Utslagspoängen avgjorde!</b> ${eq.filter(p=>!ws.includes(p)).map(p=>esc(p.n)+' hade lika många poäng, men '+up(p.u)).join('. ')}.</p>`:''}</div>${score()}
+<div class="big win"><h1>${ws.length>1?'Oavgjort!':esc(w.n)+' vinner!'}</h1><p>${ws.length>1?ws.map(p=>esc(p.n)).join(' och ')+' fick ':''}${pt(top)}${easy()?'':' och '+up(ut)}</p>${eq.length>ws.length?`<p><b>Utslagspoängen avgjorde!</b> ${eq.filter(p=>!ws.includes(p)).map(p=>esc(p.n)+' hade lika många poäng, men '+up(p.u)).join('. ')}.</p>`:''}${canTap()?'<p class="tapme">Tryck på skärmen för mer glitter!</p>':''}</div>${score()}
 ${client()?'<p class="sum">Spelledaren kan starta ett nytt spel.</p><button data-a="leave">Lämna rummet</button>':'<button class="main" data-a="again">Spela igen</button>'}<div class="tl"><h2>${esc(w.n)}s tidslinje</h2>${w.t.map(k=>mini(by[k])).join('')}</div>`}
 };
 const conn=()=>tok?`<div class="ok"><b>Spotify är anslutet</b><button data-a="out">Koppla från</button></div>${note?`<p id="msg" class="warn">${esc(note)}</p>`:''}`:`<div class="big" style="text-align:left"><h2>Anslut Spotify</h2>${note?`<p id="msg" class="warn" role="status">${esc(note)}</p>`:''}
@@ -2223,14 +2230,19 @@ const hear=async id=>{if(wait)return;if(sdk?.activateElement)sdk.activateElement
   catch(e){m=MSG[e.code]||`Något gick fel (${e.code||e.message}). Försök igen.`}
   wait=false;relist(m.replace('Tryck sedan på Spela låt igen.','Tryck sedan på spelknappen igen.'))};
 const list=q=>{const w=norm(q).split(' '),f=C.filter(c=>{const t=norm(`${c.y} ${c.a} ${c.s} ${c.l}`);return w.every(x=>t.includes(x))});return(f.length>60?`<p>Visar 60 av ${f.length} kort. Sök för att hitta fler.</p>`:'')+f.slice(0,60).map(c=>tok?mini(c).replace(/<\/div>$/,`<button class="hear" data-a="hear" data-v="${esc(c.id)}" aria-label="${heard==c.id&&playing?'Pausa':'Lyssna på'} ${esc(c.s)}" aria-pressed="${heard==c.id&&playing}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="${heard==c.id&&playing?'M6 4h4v16H6zM14 4h4v16h-4z':'M7 4v16l13-8z'}"/></svg></button></div>`):mini(c)).join('')||'<p>Inga kort matchar sökningen.</p>'};
-const render=top=>{$('#stage').style.display=S.ph=='setup'||S.ph=='end'?'':'none';const f=document.activeElement,fi=f&&f.dataset&&(f.dataset.g||f.dataset.u||f.dataset.b)&&f.id,pos=fi&&f.selectionStart;$('#app').innerHTML=V[S.ph]();mood();const on=$('.score .on');if(on)on.style.setProperty('--t',-(Date.now()%2600)+'ms');if(fi&&$('#'+fi)){$('#'+fi).focus({preventScroll:true});$('#'+fi).setSelectionRange(pos,pos)}save();publish();if(top)scrollTo(0,0)};
-const reveal=()=>{const p=S.pl[S.turn],c=by[S.cur];S.hit=ok(p.t,S.pick,c.y);if(S.hit){p.t.splice(S.pick,0,S.cur);p.b+=1}S.bon=grade(c);p.u=(p.u||0)+extra();judge(c);if(won())p.k=(p.k||0)+1;S.done.push(S.cur);S.lock=false;clearTimeout(lockT);S.ph='reveal';S.anim=true;render(1);S.anim=false;cheer();if(S.br?.pts>0)setTimeout(()=>{if(!CALM)burst(W/2,H*.75,40+S.br?.pts*70||60,420)},500)};
+// Byter ut allt runt rutan man skriver i, så att texten och tangentbordet får vara kvar
+const around=(html,id)=>{const app=$('#app'),old=document.getElementById(id),t=document.createElement('main');t.innerHTML=html;const neu=t.querySelector('#'+id);if(!old||!neu)return false;
+  const O=[],N=[];for(let e=old;e!=app;e=e.parentElement)O.unshift(e);for(let e=neu;e!=t;e=e.parentElement)N.unshift(e);if(O.length!=N.length||O.some((e,i)=>e.tagName!=N[i].tagName))return false;
+  let P=app,Q=t;O.forEach((o,i)=>{const n=N[i],K=[...Q.childNodes],k=K.indexOf(n);for(const c of[...P.childNodes])if(c!=o)c.remove();for(const c of K.slice(0,k))P.insertBefore(c,o);for(const c of K.slice(k+1))P.append(c);
+    if(o!=old){for(const x of[...o.attributes])if(!n.hasAttribute(x.name))o.removeAttribute(x.name);for(const x of n.attributes)o.setAttribute(x.name,x.value)}P=o;Q=n});return true};
+const render=top=>{$('#stage').style.display=S.ph=='setup'||S.ph=='end'?'':'none';const f=document.activeElement,fi=f&&f.dataset&&(f.dataset.g||f.dataset.u||f.dataset.b)&&f.id,pos=fi&&f.selectionStart;const html=V[S.ph](),kept=fi&&around(html,fi);if(!kept)$('#app').innerHTML=html;mood();news();const on=$('.score .on');if(on)on.style.setProperty('--t',-(Date.now()%2600)+'ms');if(!kept&&fi&&$('#'+fi)){$('#'+fi).focus({preventScroll:true});$('#'+fi).setSelectionRange(pos,pos)}save();publish();if(top)scrollTo(0,0)};
+const reveal=()=>{const p=S.pl[S.turn],c=by[S.cur];S.hit=ok(p.t,S.pick,c.y);if(S.hit){p.t.splice(S.pick,0,S.cur);p.b+=1}S.bon=grade(c);p.u=(p.u||0)+extra();judge(c);if(won())p.k=(p.k||0)+1;S.done.push(S.cur);S.ph='reveal';S.anim=true;render(1);S.anim=false;cheer();if(S.br?.pts>0)setTimeout(()=>{if(!CALM)burst(W/2,H*.75,40+S.br?.pts*70||60,420)},500)};
 // Samma knappar hos de andra skickar till spelledaren i stället
-const GA={flip(){tell('flip',{pick:S.pick,ans:S.ans})},swap(){tell('swap')},bon(_,v){tell('bon',{v:+v})},next(){tell('next')},brill(){tell('claim')},pass(){tell('pass')},bundo(){tell('unclaim')},bhand(){const o=tidy(draft());if(!Object.keys(o).length){ui.empty=true;return render()}tell('brill',{ans:o})},brt(_,v){tell('brt',{v:+v})}};
+const GA={flip(){tell('flip',{pick:S.pick,ans:S.ans})},swap(){tell('swap')},bon(_,v){tell('bon',{v:+v})},next(){tell('next')},brill(){tell('claim')},bundo(){tell('unclaim')},bhand(){const o=tidy(draft());if(!Object.keys(o).length){ui.empty=true;return render()}tell('brill',{ans:o})},brt(_,v){tell('brt',{v:+v})}};
 const A={
- brill(_,v){if(S.br||!S.on||easy())return;draft();let i;if(net){i=me();if(i<0||i==S.turn)return}else{const o=S.pl.map((p,i)=>i).filter(i=>i!=S.turn);if(v==null&&o.length>1){ui.choose=true;return render()}i=v==null?o[0]:+v}ui.choose=false;S.br={i,done:false,ans:{},at:Date.now()};render();hold()},
- bhand(){if(!S.br||S.br.done)return;ui.empty=!bSet(draft());render(!net&&S.br.done);hold()},
- bundo(){if(S.br&&!S.br.done){S.br=null;if(S.lock&&net)return pass(myId)}render()},
+ brill(_,v){if(S.br||!S.on||easy())return;draft();let i;if(net){i=me();if(i<0||i==S.turn)return}else{const o=S.pl.map((p,i)=>i).filter(i=>i!=S.turn);if(v==null&&o.length>1){ui.choose=true;return render()}i=v==null?o[0]:+v}ui.choose=false;S.br={i,done:false,ans:{}};render()},
+ bhand(){if(!S.br||S.br.done)return;ui.empty=!bSet(draft());render(!net&&S.br.done)},
+ bundo(){if(S.br&&!S.br.done)S.br=null;render()},
  brt(_,v){v=+v;if(!S.br?.done||!wrote(S.br.ans,v))return;S.br.ok=S.br.ok.includes(v)?S.br.ok.filter(x=>x!=v):[...S.br.ok,v];settle();render()},
  async join(){const c=ui.code.trim().toUpperCase(),n=nm(ui.name);if(busy)return;if(!/^[A-Z]{5}$/.test(c)||!n){note=n?'Rumskoden är fem bokstäver.':'Skriv ditt namn.';if(S.ph=='setup')S={...fresh(),ph:'join'};return render()}
    hush();busy=true;note='';render();store('name',n);
@@ -2242,15 +2254,15 @@ const A={
  async room(){if(busy)return;hush();busy=true;note='';render();const c=newId(5);
    try{const o={...fresh(),names:S.names,era:S.era,mix:S.mix,lvl:S.lvl,goal:S.goal,ph:'lobby',ppl:[]};await send(ref('/state',c),'PUT',{j:JSON.stringify({ph:'lobby',ppl:[]})});busy=false;seen=new Set();setNet({role:'host',code:c});S=o;ui.shared=false;render(1);connect()}
    catch{busy=false;note='Det gick inte att skapa rummet. Kontrollera internet och databasens adress och regler.';render(1)}},
- share(){const u=link();if(navigator.share)navigator.share({title:'Good evening Europe',text:'Gå med i spelet. Rumskod: '+net.code,url:u}).catch(()=>{});else navigator.clipboard?.writeText(u).then(()=>{ui.shared=true;render()}).catch(()=>{})},
+ share(){const u=link();if(navigator.share)navigator.share({title:'Good evening Europe!',text:'Gå med i spelet. Rumskod: '+net.code,url:u}).catch(()=>{});else navigator.clipboard?.writeText(u).then(()=>{ui.shared=true;render()}).catch(()=>{})},
  self(){const n=nm(ui.name);if(!n)return;store('name',n);const s=S.ppl.find(p=>p.n.toLowerCase()==n.toLowerCase());if(s)s.id=myId;else S.ppl.push({id:myId,n});render()},
  kick(_,v){S.ppl=S.ppl.filter(p=>p.id!=v);render()},
  shut(){const u=ref('');setNet(null);send(u,'DELETE').catch(()=>{});banner();keepOn();S={...fresh(),names:S.names,era:S.era,mix:S.mix,lvl:S.lvl,goal:S.goal};render(1)},
  begin(){hush();heard=null;note='';S.deck=shuf(pool().map(c=>c.id));S.pl=S.ppl.map(p=>({id:p.id,n:p.n,b:0,u:0,k:0,t:[S.deck.pop()]}));S.turn=0;S.done=[];S.ph='play';draw();render(1)},
- play(){if(sdk?.activateElement)sdk.activateElement();run(async()=>{const id=await device();
+ play(){stopCd();if(sdk?.activateElement)sdk.activateElement();run(async()=>{const id=await device();
    if(!S.on||uris[S.cur]===undefined)for(let n=0;S.cur&&!await uriFor(by[S.cur]);n++){if(n>14)throw fail('none');draw()}
    if(!S.cur)return;await begin1(id,uris[S.cur]);playing=true;S.on=true})},
- spk(){run(async()=>{const d=((await api('/me/player/devices'))?.devices||[]).filter(x=>x.id&&!x.is_restricted&&x.id!=sdkId);spk=[...(sdkId?[{id:'WEB',n:'Den här webbläsaren'}]:[]),...d.map(x=>({id:x.id,n:x.name||'Spotify'}))]})},
+ spk(){stopCd();run(async()=>{const d=((await api('/me/player/devices'))?.devices||[]).filter(x=>x.id&&!x.is_restricted&&x.id!=sdkId);spk=[...(sdkId?[{id:'WEB',n:'Den här webbläsaren'}]:[]),...d.map(x=>({id:x.id,n:x.name||'Spotify'}))]})},
  spkset(_,v){store('dev',v);if(v=='WEB')sdkBad=false;spk=null;if(S.on)A.play();else render()},
  pause(){run(async()=>{await put(playing?'pause':'play');playing=!playing})},
  login(){const c=$('#cid').value.trim();if(!/^[0-9a-f]{32}$/i.test(c)){note='Client ID ska vara 32 tecken, bara siffror och bokstäverna a till f.';store('cid',c);render();return}login(c)},
@@ -2262,24 +2274,22 @@ const A={
  del(_,v){S.names.splice(v,1);render()},
  start(){hush();heard=null;S.names=S.names.map((n,i)=>n.trim()||'Spelare '+(i+1));S.deck=shuf(pool().map(c=>c.id));S.pl=S.names.map(n=>({n,b:0,t:[S.deck.pop()]}));S.turn=0;S.done=[];note='';S.ph='play';draw();render(1)},
  pick(_,v){S.msg='';S.pick=+v;render()},
- flip(){lockIn()},
- pass(){if(!S.lock||S.br)return;if(!net)return reveal();if(me()>=0&&!mine())pass(myId)},
- force(){if(!force())return;S.br=null;reveal()},
- miss(){hush();uris[S.cur]=null;store('uris2',uris);draw();render(1)},
- swap(){const p=S.pl[S.turn];if(!(p.k>0))return;p.k--;hush();note='';draw();render(1)},
+ flip(){reveal()},
+ miss(){hush();uris[S.cur]=null;store('uris2',uris);draw();S.fl='Låten byttes ut eftersom det var fel version.';render(1)},
+ swap(){const p=S.pl[S.turn];if(!(p.k>0))return;p.k--;hush();note='';draw();S.fl=p.n+' bytte låt för en token.';render(1)},
  hear(_,v){hear(v)},
  bon(_,v){v=+v;const p=S.pl[S.turn],h=S.bon.includes(v),was=S.bon,now=S.bon=h?was.filter(x=>x!=v):[...was,v];p.u=(p.u||0)+(easy()?0:h?-.5:.5);const w=won();S.bon=was;const o=won();S.bon=now;settle();p.k=(p.k||0)+w-o;render();if(!h){const q=$(`[data-a=bon][data-v="${v}"]`).getBoundingClientRect();burst(q.right-50,q.top+q.height/2,w&&!o?120:35,w&&!o?520:300)}},
  next(){hush();note='';if(last())S.ph='end';else{S.turn=(S.turn+1)%S.pl.length;S.ph='play';draw()}render(1)},
  again(){const pp=(S.pl||[]).map(p=>({id:p.id,n:p.n}));hush();note='';S={...fresh(),names:S.names,era:S.era,mix:S.mix,lvl:S.lvl,goal:S.goal};if(host()){S.ph='lobby';S.ppl=pp}render(1)},
- quit(){if(quit){quit=false;A.again()}else{quit=true;render();setTimeout(()=>{if(quit){quit=false;if(S.ph=='play')render()}},4000)}}
+ quit(){stopCd();if(quit){quit=false;A.again()}else{quit=true;render();setTimeout(()=>{if(quit){quit=false;if(S.ph=='play')render()}},4000)}}
 };
 $('#app').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b&&!b.disabled)(client()&&GA[b.dataset.a]||A[b.dataset.a])(b.dataset.k,b.dataset.v)});
-$('#app').addEventListener('input',e=>{if(e.target.id=='q')$('#list').innerHTML=list(e.target.value);else if(e.target.dataset.b){draft()[e.target.dataset.b]=e.target.value;ui.empty=false;$('.brill [role=status]')?.remove()}else if(e.target.dataset.u)ui[e.target.dataset.u]=e.target.value;else if(e.target.dataset.g){S.ans={...S.ans,[e.target.dataset.g]:e.target.value};if($('#left'))$('#left').textContent=left();save()}else if(e.target.dataset.i){S.names[e.target.dataset.i]=e.target.value;save()}});
+$('#app').addEventListener('input',e=>{if(e.target.id=='q')$('#list').innerHTML=list(e.target.value);else if(e.target.dataset.b){draft()[e.target.dataset.b]=e.target.value;ui.empty=false;$('.brill [role=status]')?.remove()}else if(e.target.dataset.u)ui[e.target.dataset.u]=e.target.value;else if(e.target.dataset.g){S.ans={...S.ans,[e.target.dataset.g]:e.target.value};$('#left').textContent=left();save()}else if(e.target.dataset.i){S.names[e.target.dataset.i]=e.target.value;save()}});
 $('#app').addEventListener('keydown',e=>{if(e.key=='Enter'&&e.target.id=='jn')return A.join();if(e.key!='Enter'||!e.target.dataset.g)return;e.preventDefault();const a=[...document.querySelectorAll('[data-g]')],n=a[a.indexOf(e.target)+1];n?n.focus():e.target.blur()});
 const boot=d=>{let o=d&&d.ph?d:null;if(!o)try{o=JSON.parse(localStorage.getItem(KEY))}catch{}
- if(o&&V[o.ph]&&(o.ph=='setup'||o.ph=='lobby'&&host()||(o.pl||[]).every(p=>p.t.every(k=>by[k]))&&(o.ph=='end'||by[o.cur])))S={...fresh(),...o};if(!MIX[S.mix])S.mix='all';if(S.deck)S.deck=S.deck.filter(k=>by[k]);if(host()&&S.ph=='setup')setNet(null);if(!host()&&S.pl?.some(p=>p.id))S=fresh();render()};
+ if(o&&V[o.ph]&&(o.ph=='setup'||o.ph=='lobby'&&host()||(o.pl||[]).every(p=>p.t.every(k=>by[k]))&&(o.ph=='end'||by[o.cur])))S={...fresh(),...o};if(!MIX[S.mix])S.mix='all';if(S.deck)S.deck=S.deck.filter(k=>by[k]);if(host()&&S.ph=='setup')setNet(null);if(!host()&&S.pl?.some(p=>p.id))S=fresh();ui.fl=S.q;render()};
 const inv=(new URLSearchParams(location.search).get('rum')||'').toUpperCase().slice(0,5);if(inv)history.replaceState(null,'',HOME);
 back().then(()=>{if(ROOMS&&inv&&!(host()&&net.code==inv)&&!(client()&&net.code==inv)){if(client())setNet(null);ui.code=inv;S={...fresh(),ph:'join'};render()}
-  else if(client()){S={...fresh(),ph:'lobby',ppl:[]};render();connect()}else{boot();if(host())connect();hold()}startSdk()});if('serviceWorker' in navigator&&isSecureContext)navigator.serviceWorker.register('sw.js').catch(()=>{});
+  else if(client()){S={...fresh(),ph:'lobby',ppl:[]};render();connect()}else{boot();if(host())connect()}startSdk()});if('serviceWorker' in navigator&&isSecureContext)navigator.serviceWorker.register('sw.js').catch(()=>{});
 }
 </script></body></html>

@@ -1,4 +1,4 @@
-# Good evening Europe 🎤
+# Good evening Europe! 🎤
 
 Ett musikspel för Eurovisionälskare. Lyssna på en låt, placera den rätt på din tidslinje och visa vad du kan om artist, låt, land och placering.
 
@@ -31,7 +31,7 @@ Små stavfel godkänns, och en rättning går att ändra för hand.
 
 ### Briljera
 
-I Hard mode får en av de andra lämna in egna svar innan kortet vänds.
+I Hard mode får en av de andra lämna in egna svar innan den som har turen vänder kortet. Sedan är det för sent, och det som inte är inlämnat räknas inte.
 
 - Rätt svar ger ½ utslagspoäng, men bara om den som har turen missade samma sak.
 - Fel svar ger −1 utslagspoäng.
