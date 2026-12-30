@@ -1948,7 +1948,7 @@ const store=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(
 const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ø/g,'o').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const sim=(a,b)=>{const g=s=>{s=s.replace(/ /g,'');return new Set([...s].slice(1).map((c,i)=>s[i]+c))},x=g(a),y=g(b);let n=0;x.forEach(k=>y.has(k)&&n++);return 2*n/(x.size+y.size||1)};
 // Låtar där en viss inspelning är bestämd för hand
-const PIN={'1991Carola':'spotify:track:06xX9E1BTTwyOwyaBuszSK','2013ByeAlex':'spotify:track:27XeYuCNHvbBgxbMFSdlkz','2009AySel & Arash':'spotify:track:4xMRFkFYufAuTEKR0YMN3Z','2002Marie N':'spotify:track:5lBvaNJBnbTrol62SlHbdE'};
+const PIN={'1991Carola':'spotify:track:06xX9E1BTTwyOwyaBuszSK','2013ByeAlex':'spotify:track:27XeYuCNHvbBgxbMFSdlkz','2012Pasha Parfeny':'spotify:track:7cpOKiJAbRLvmMJdzckE3Y','2009AySel & Arash':'spotify:track:4xMRFkFYufAuTEKR0YMN3Z','2002Marie N':'spotify:track:5lBvaNJBnbTrol62SlHbdE'};
 // Konserter och senare tolkningar, i låtens eller albumets namn
 const LIVE=/\b(live|concert|konsert|gospel|unplugged|acoustic|akustisk\w*|symphon\w*|orchestral|re-?recorded|demo|new version|ny version)\b/i;
 // Tävlingsbidrag får vara högst tre minuter, så längre inspelningar är oftast albumversioner
