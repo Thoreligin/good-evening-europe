@@ -57,7 +57,7 @@ fieldset{border:0;padding:0;margin:0;display:grid;gap:8px}legend{padding:0 0 8px
 .ans{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}.ans label{font-weight:600;font-size:14px;display:grid;gap:4px}.ans label:nth-child(n+3){grid-column:1/-1}.ans input{background:var(--bg)}#left{text-align:center}.res{display:grid;gap:6px}.res button{justify-content:space-between;text-align:left;gap:12px}.res b{display:block;font-weight:800;overflow-wrap:anywhere}.res span+span{flex:none}
 .ask{background:#223e65ee;border:1px solid #4f8fae;border-radius:14px;padding:14px 16px}.ask>b{color:var(--sky);font-size:18px}.ask ul{margin:6px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:4px 16px}.ask li::before{content:'?  ';font-weight:800}.sum{font-size:20px;text-align:center}#msg:empty{display:none}.step{text-align:left;display:grid;gap:8px}.step .btn{flex:1 1 auto}
 code{background:var(--bg);border-radius:6px;padding:2px 6px;overflow-wrap:anywhere}.big ol{padding-left:20px;margin:0;display:grid;gap:10px}.big ol a{color:var(--sky);font-weight:600}.big input{background:var(--bg)}.ok{display:flex;gap:12px;align-items:center;justify-content:space-between}
-.cols,.col{display:contents}
+.fav{justify-self:center;border:1px solid var(--pink);border-radius:99px;padding:5px 16px;font-weight:700;color:#ffb0e6}.ver{text-align:center;font-size:14px;color:var(--mute)}.cols,.col{display:contents}
 @media (hover:hover){button:not(:disabled):hover,.btn:hover{filter:brightness(1.18)}}
 @media (min-width:960px){
 main{max-width:1160px;padding:28px 32px 48px;gap:24px}
@@ -220,7 +220,7 @@ const SONGS=[
 "1964|António Calvário|Oração|Portugal|13|",
 "1964|Sabahudin Kurt|Život je sklopio krug|Jugoslavien|13|",
 "1964|Anita Traversi|I Miei Pensieri|Schweiz|13|",
-"1965|France Gall|Poupée de cire, poupée de son|Luxemburg|1|k",
+"1965|France Gall|Poupée de cire, poupée de son|Luxemburg|1|kf",
 "1965|Kathy Kirby|I Belong|Storbritannien|2|",
 "1965|Guy Mardel|N'avoue Jamais|Frankrike|3|",
 "1965|Udo Jürgens|Sag Ihr, Ich Lass' Sie Grüßen|Österrike|4|",
@@ -298,7 +298,7 @@ const SONGS=[
 "1969|Jean-Jacques|Maman, Maman|Monaco|6|",
 "1969|Muriel Day and the Lindsays|The Wages Of Love|Irland|7|",
 "1969|Louis Neefs|Jennifer Jennings|Belgien|7|",
-"1969|Tommy Körberg|Judy, min vän|Sverige|9|k",
+"1969|Tommy Körberg|Judy, min vän|Sverige|9|ke",
 "1969|Siw Malmkvist|Primaballerina|Västtyskland|9|",
 "1969|Romuald|Cathérine|Luxemburg|11|",
 "1969|Jarkko and Laura|Kuin Silloin Ennen|Finland|12|",
@@ -449,7 +449,7 @@ const SONGS=[
 "1978|Caline and Olivier Toussaint|Les Jardins De Monaco|Monaco|4|",
 "1978|Colm T. Wilkinson|Born To Sing|Irland|5|",
 "1978|Ireen Sheer|Feuer|Västtyskland|6|",
-"1978|Baccara|Parlez-vous Français?|Luxemburg|7|",
+"1978|Baccara|Parlez-vous Français?|Luxemburg|7|f",
 "1978|Tania Tsanaklidou|Charlie Chaplin|Grekland|8|",
 "1978|José Vélez|Bailemos Un Vals|Spanien|9|",
 "1978|Carole Vinci|Vivre|Schweiz|9|",
@@ -521,7 +521,7 @@ const SONGS=[
 "1981|Modern Folk Trio and Aysegül|Dönme Dolap|Turkiet|18|",
 "1981|Carlos Paião|Play-back|Portugal|18|",
 "1981|Finn Kalvik|Aldri i Livet|Norge|20|",
-"1982|Nicole|Ein bißchen Frieden|Västtyskland|1|k",
+"1982|Nicole|Ein bißchen Frieden|Västtyskland|1|ke",
 "1982|Avi Toledano|Hora|Israel|2|",
 "1982|Arlette Zola|Amour On T'aime|Schweiz|3|",
 "1982|Stella|Si Tu Aimes Ma Musique|Belgien|4|",
@@ -660,7 +660,7 @@ const SONGS=[
 "1988|Dora|Voltarei|Portugal|18|",
 "1988|Boulevard|Nauravat Silmät Muistetaan|Finland|20|",
 "1988|Wilfried|Lisa Mona Lisa|Österrike|21|",
-"1989|Riva|Rock Me|Jugoslavien|1|k",
+"1989|Riva|Rock Me|Jugoslavien|1|kf",
 "1989|Live Report|Why Do I Always Get It Wrong|Storbritannien|2|",
 "1989|Birthe Kjær|Vi Maler Byen Rød|Danmark|3|k",
 "1989|Tommy Nilsson|En dag|Sverige|4|k",
@@ -686,7 +686,7 @@ const SONGS=[
 "1990|Joelle Ursull|White And Black Blues|Frankrike|2|",
 "1990|Liam Reilly|Somewhere In Europe|Irland|2|",
 "1990|Stjórnin|Eitt Lag Enn|Island|4|",
-"1990|Azúcar Moreno|Bandido|Spanien|5|k",
+"1990|Azúcar Moreno|Bandido|Spanien|5|ke",
 "1990|Emma|Give A Little Love Back To The World|Storbritannien|6|",
 "1990|Tajci|Hajde Da Ludujemo|Jugoslavien|7|",
 "1990|Lonnie Devantier|Hallo Hallo|Danmark|8|",
@@ -752,7 +752,7 @@ const SONGS=[
 "1993|Niamh Kavanagh|In Your Eyes|Irland|1|k",
 "1993|Sonia|Better the Devil You Know|Storbritannien|2|",
 "1993|Annie Cotton|Moi, Tout Simplement|Schweiz|3|",
-"1993|Patrick Fiori|Mama Corsica|Frankrike|4|",
+"1993|Patrick Fiori|Mama Corsica|Frankrike|4|f",
 "1993|Silje Vige|Alle Mine Tankar|Norge|5|",
 "1993|Ruth Jacott|Vrede|Nederländerna|6|",
 "1993|Arvingarna|Eloise|Sverige|7|k",
@@ -826,10 +826,10 @@ const SONGS=[
 "1996|Elisabeth Andreasson|I Evighet|Norge|2|",
 "1996|One More Time|Den vilda|Sverige|3|ke",
 "1996|Maja Blagdan|Sveta Ljubav|Kroatien|4|",
-"1996|Ivo Linna and Maarja-Liis Ilus|Kaelakee Hääl|Estland|5|",
+"1996|Ivo Linna and Maarja-Liis Ilus|Kaelakee Hääl|Estland|5|f",
 "1996|Lúcia Moniz|O Meu Coração Não Tem Cor|Portugal|6|",
 "1996|Maxine & Franklin Brown|De Eerste Keer|Nederländerna|7|",
-"1996|Gina G|Ooh Aah... Just a Little Bit|Storbritannien|8|k",
+"1996|Gina G|Ooh Aah... Just a Little Bit|Storbritannien|8|ke",
 "1996|Constantinos|Mono Gia Mas|Cypern|9|",
 "1996|Miriam Christine|In A Woman's Heart|Malta|10|",
 "1996|George Nußbaumer|Weil's Dr Guat Got|Österrike|10|",
@@ -1093,7 +1093,7 @@ const SONGS=[
 "2006|Lordi|Hard Rock Hallelujah|Finland|1|kf",
 "2006|Dima Bilan|Never Let You Go|Ryssland|2|ef",
 "2006|Hari Mata Hari|Lejla|Bosnien och Hercegovina|3|",
-"2006|Mihai Traistariu|Tornero|Rumänien|4|",
+"2006|Mihai Traistariu|Tornero|Rumänien|4|f",
 "2006|Carola|Invincible|Sverige|5|k",
 "2006|LT United|We Are The Winners|Litauen|6|f",
 "2006|Tina Karol|Show Me Your Love|Ukraina|7|",
@@ -1346,7 +1346,7 @@ const SONGS=[
 "2012|Roman Lob|Standing Still|Tyskland|8|",
 "2012|Nina Zilli|L'Amore È Femmina (Out Of Love)|Italien|9|",
 "2012|Pastora Soler|Quédate Conmigo|Spanien|10|",
-"2012|Pasha Parfeny|Lăutar|Moldavien|11|f",
+"2012|Pasha Parfeny|Lăutar|Moldavien|11|ef",
 "2012|Mandinga|Zaleilah|Rumänien|12|",
 "2012|Kaliopi|Crno I Belo|Nordmakedonien|13|",
 "2012|Donny Montell|Love Is Blind|Litauen|14|",
@@ -1355,7 +1355,7 @@ const SONGS=[
 "2012|Eleftheria Eleftheriou|Aphrodisiac|Grekland|17|",
 "2012|Maya Sar|Korake Ti Znam|Bosnien och Hercegovina|18|",
 "2012|Jedward|Waterline|Irland|19|f",
-"2012|Greta Salóme & Jónsi|Never Forget|Island|20|",
+"2012|Greta Salóme & Jónsi|Never Forget|Island|20|f",
 "2012|Kurt Calleja|This Is The Night|Malta|21|",
 "2012|Anggun|Echo (You And I)|Frankrike|22|",
 "2012|Soluna Samay|Should've Known Better|Danmark|23|f",
@@ -1543,7 +1543,7 @@ const SONGS=[
 "2017|Robin Bengtsson|I Can't Go On|Sverige|5|k",
 "2017|Francesco Gabbani|Occidentali's Karma|Italien|6|ke",
 "2017|Ilinca feat. Alex Florea|Yodel It!|Rumänien|7|f",
-"2017|Joci Pápai|Origo|Ungern|8|",
+"2017|Joci Pápai|Origo|Ungern|8|f",
 "2017|Isaiah Firebrace|Don't Come Easy|Australien|9|",
 "2017|Jowst|Grab the Moment|Norge|10|",
 "2017|OG3NE|Lights And Shadows|Nederländerna|11|",
@@ -1631,7 +1631,7 @@ const SONGS=[
 "2019|Chingiz|Truth|Azerbajdzjan|8|",
 "2019|Kate Miller-Heidke|Zero Gravity|Australien|9|",
 "2019|Hatari|Hatrið mun sigra|Island|10|",
-"2019|Lake Malawi|Friend of a Friend|Tjeckien|11|e",
+"2019|Lake Malawi|Friend of a Friend|Tjeckien|11|ef",
 "2019|Leonora|Love Is Forever|Danmark|12|e",
 "2019|Tamta|Replay|Cypern|13|",
 "2019|Michela Pace|Chameleon|Malta|14|",
@@ -1708,7 +1708,7 @@ const SONGS=[
 "2021|Gjon's Tears|Tout l'univers|Schweiz|3|kf",
 "2021|Daði og Gagnamagnið|10 Years|Island|4|ke",
 "2021|Go_A|Shum|Ukraina|5|ke",
-"2021|Blind Channel|Dark Side|Finland|6|k",
+"2021|Blind Channel|Dark Side|Finland|6|ke",
 "2021|Destiny|Je Me Casse|Malta|7|ke",
 "2021|The Roop|Discoteque|Litauen|8|ke",
 "2021|Manizha|Russian Woman|Ryssland|9|",
@@ -1779,7 +1779,7 @@ const SONGS=[
 "2022|Emma Muscat|I Am What I Am|Malta|0|",
 "2022|LUM!X & Pia Maria|Halo|Österrike|0|ke",
 "2022|Vladana|Breathe|Montenegro|0|",
-"2022|Intelligent Music Project|Intention|Bulgarien|0|",
+"2022|Intelligent Music Project|Intention|Bulgarien|0|f",
 "2022|Circus Mircus|Lock Me In|Georgien|0|",
 "2022|LPS|Disko|Slovenien|0|",
 "2023|Loreen|Tattoo|Sverige|1|k",
@@ -1843,7 +1843,7 @@ const SONGS=[
 "2024|Nebulossa|Zorra|Spanien|22|k",
 "2024|Raiven|Veronika|Slovenien|23|",
 "2024|Kaleen|We Will Rave|Österrike|24|k",
-"2024|Gåte|Ulveham|Norge|25|",
+"2024|Gåte|Ulveham|Norge|25|f",
 "2024|Besa|Titan|Albanien|0|",
 "2024|Electric Fields|One Milkali (One Blood)|Australien|0|",
 "2024|Fahree & Ilkin Dovlatov|Özünlə apar|Azerbajdzjan|0|",
@@ -1860,7 +1860,7 @@ const SONGS=[
 "2025|Yuval Raphael|New Day Will Rise|Israel|2|",
 "2025|Tommy Cash|Espresso Macchiato|Estland|3|ke",
 "2025|KAJ|Bara bada bastu|Sverige|4|kef",
-"2025|Lucio Corsi|Volevo essere un duro|Italien|5|k",
+"2025|Lucio Corsi|Volevo essere un duro|Italien|5|kf",
 "2025|Klavdia|Asteromata|Grekland|6|",
 "2025|Louane|Maman|Frankrike|7|k",
 "2025|Shkodra Elektronike|Zjerm|Albanien|8|",
@@ -1880,7 +1880,7 @@ const SONGS=[
 "2025|Laura Thorn|La poupée monte le son|Luxemburg|22|e",
 "2025|Sissal|Hallucination|Danmark|23|",
 "2025|Melody|Esa diva|Spanien|24|",
-"2025|Væb|Róa|Island|25|k",
+"2025|Væb|Róa|Island|25|kf",
 "2025|Gabry Ponte|Tutta l'Italia|San Marino|26|k",
 "2025|Go-Jo|Milkshake Man|Australien|0|",
 "2025|Mamagama|Run with U|Azerbajdzjan|0|",
@@ -1939,16 +1939,16 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
 const place=p=>({1:'Vinnare',0:'Ej till final','-1':'Diskad','-2':'Tävlingen inställd','-3':'Hölls hemlig'})[p];
 const ord=p=>p<1||p==1?place(p):(([1,2].includes(p%10)&&![11,12].includes(p%100))?p+':a plats':p+':e plats');
 const ERA={old:['1956–1989',c=>c.y<1990],mid:['1990–2009',c=>c.y>1989&&c.y<2010],new:['2010–2026',c=>c.y>2009]};
-const MIX={all:['Alla låtar',()=>1],pop:['Mest spelade och klassiker',c=>c.k],top:['Topp 10',c=>c.p>0&&c.p<11],win:['Bara vinnare',c=>c.p==1],swe:['Bara Sverige',c=>c.l=='Sverige'],spec:['Special: 1997–1999',c=>c.y>1996&&c.y<2000],elin:['Elins favoriter',c=>c.e],frida:['Fridas favoriter',c=>c.f]};
+const MIX={all:['Alla låtar',()=>1],pop:['Mest spelade och klassiker',c=>c.k],top:['Topp 10',c=>c.p>0&&c.p<11],win:['Bara vinnare',c=>c.p==1],swe:['Bara Sverige',c=>c.l=='Sverige'],spec:['Special: 1997–1999',c=>c.y>1996&&c.y<2000],elin:['Elins favoriter',c=>c.e],frida:['Fridas favoriter',c=>c.f],duo:['Elins och Fridas favoriter',c=>c.e||c.f]};
 // En favoritkategori visas när den har minst tio låtar
-for(const k of['elin','frida'])if(C.filter(MIX[k][1]).length<10)delete MIX[k];
+for(const k of['elin','frida','duo'])if(C.filter(MIX[k][1]).length<10)delete MIX[k];
 const fresh=()=>({ph:'setup',names:['Spelare 1','Spelare 2'],era:[],mix:'all',goal:10,lvl:'hard',mode:'open',done:[],msg:'',q:0});
 let S=fresh(),quit=false;
 const store=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem('eh-'+k));if(v===null)localStorage.removeItem('eh-'+k);else localStorage.setItem('eh-'+k,JSON.stringify(v))}catch{return null}};
 const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ø/g,'o').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const sim=(a,b)=>{const g=s=>{s=s.replace(/ /g,'');return new Set([...s].slice(1).map((c,i)=>s[i]+c))},x=g(a),y=g(b);let n=0;x.forEach(k=>y.has(k)&&n++);return 2*n/(x.size+y.size||1)};
 // Låtar där en viss inspelning är bestämd för hand
-const PIN={'1991Carola':'spotify:track:06xX9E1BTTwyOwyaBuszSK','2013ByeAlex':'spotify:track:27XeYuCNHvbBgxbMFSdlkz','2012Pasha Parfeny':'spotify:track:7cpOKiJAbRLvmMJdzckE3Y','2009AySel & Arash':'spotify:track:4xMRFkFYufAuTEKR0YMN3Z','2002Marie N':'spotify:track:5lBvaNJBnbTrol62SlHbdE'};
+const PIN={'1991Carola':'spotify:track:06xX9E1BTTwyOwyaBuszSK','2013ByeAlex':'spotify:track:27XeYuCNHvbBgxbMFSdlkz','1996Ivo Linna and Maarja-Liis Ilus':'spotify:track:1ufMUhy7AHAym3R9ZQsBiT','2012Pasha Parfeny':'spotify:track:7cpOKiJAbRLvmMJdzckE3Y','2009AySel & Arash':'spotify:track:4xMRFkFYufAuTEKR0YMN3Z','2002Marie N':'spotify:track:5lBvaNJBnbTrol62SlHbdE'};
 // Konserter och senare tolkningar, i låtens eller albumets namn
 const LIVE=/\b(live|concert|konsert|gospel|unplugged|acoustic|akustisk\w*|symphon\w*|orchestral|re-?recorded|demo|new version|ny version)\b/i;
 // Tävlingsbidrag får vara högst tre minuter, så längre inspelningar är oftast albumversioner
@@ -2063,6 +2063,7 @@ const soon=()=>(client()?S.nx:nx)?`<div class="soon"><span>${last()?'Vinnaren vi
 const draw=()=>{S.fl=null;arm();S.on=false;S.q=(S.q||0)+1; // nytt kort; slängda kort blandas om när leken tar slut
   if(!S.deck.length){const used=new Set(S.pl.flatMap(p=>p.t));used.add(S.cur);S.deck=shuf(pool().map(c=>c.id).filter(k=>!used.has(k)))}
   S.cur=S.deck.pop()||null;S.pick=null;S.bon=[];S.ans={};S.br=null;S.late=null;if(!S.cur)S.ph='end'};
+const fav=c=>c.e||c.f?`<p class="fav">♥ ${c.e&&c.f?'Elins och Fridas':c.e?'Elins':'Fridas'} favorit</p>`:'';
 const mini=(c,n)=>`<div class="mini${n?' new':''}"><span class="year">${c.y}</span><span><b>${esc(c.s)}</b>${esc(c.a)}, ${c.l}. ${ord(c.p)}</span></div>`;
 const opts=(o,k)=>Object.entries(o).map(([v,x])=>`<button data-a="set" data-k="${k}" data-v="${v}" aria-pressed="${S[k]==v}">${x[0]}</button>`).join('');
 const pt=n=>String(n).replace('.',',').replace('-','−')+' poäng',up=n=>String(n||0).replace('.',',').replace('-','−')+' briljeringspoäng';
@@ -2202,14 +2203,15 @@ let taps=0,tapT=0;
 document.addEventListener('pointerdown',e=>{if(!canTap()||e.target.closest?.('button,a,input'))return;burst(e.clientX,e.clientY,110,620);if(!client())return boom(1);taps++;
   if(!tapT)tapT=setTimeout(()=>{const n=taps;taps=tapT=0;if(client())send(ref('/in'),'POST',{j:JSON.stringify({a:'boom',id:myId,n})}).catch(()=>{})},300)});
 document.addEventListener('copy',e=>{if(!e.target.closest?.('input,code'))e.preventDefault()});
+const VERSION='Version 35, 30 december 2026',ver=()=>`<p class="ver">${VERSION}</p>`;
 const V={
-join(){return `<h1>Good evening Europe!</h1><div class="ask"><b>Gå med i ett spel</b>${note?`<p id="msg" class="warn" role="status">${esc(note)}</p>`:''}${joinBox()}<p>Du behöver inte Spotify. Låtarna spelas hos spelledaren.</p></div><button data-a="home">Till startsidan</button>`},
+join(){return `<h1>Good evening Europe!</h1><div class="ask"><b>Gå med i ett spel</b>${note?`<p id="msg" class="warn" role="status">${esc(note)}</p>`:''}${joinBox()}<p>Du behöver inte Spotify. Låtarna spelas hos spelledaren.</p></div><button data-a="home">Till startsidan</button>${ver()}`},
 lobby(){const G=client(),P=S.ppl||[];return `<h1>${G?'Du är med!':'Bjud in de andra'}</h1>
 <div class="cols"><div class="col">${G?`<div class="big"><h2>${esc(P.find(p=>p.id==myId)?.n||ui.name)}</h2><p id="msg" role="status">Väntar på att spelledaren startar spelet.</p></div>`:`<div class="big"><p>Skanna koden med telefonens kamera</p>${qr(link())}<p>eller öppna spelet och skriv rumskoden</p><span class="code">${net.code}</span><button data-a="share">${ui.shared?'Länken är kopierad':'Dela länken'}</button></div>`}
 </div><div class="col">${!G&&sdkId?'<p>Musiken spelas här i webbläsaren.</p>':''}
 <fieldset><legend>Med i spelet: ${P.length}</legend>${P.map(p=>`<div class="ok who"><b>${esc(p.n)}${p.id==myId?' (den här enheten)':''}</b>${G?'':`<button data-a="kick" data-v="${esc(p.id)}">Ta bort</button>`}</div>`).join('')||'<p>Ingen har gått med än.</p>'}</fieldset>
 ${G?'<button data-a="leave">Lämna rummet</button>':`${P.some(p=>p.id==myId)?'':`<fieldset><legend>Ska du svara på den här enheten?</legend><div class="pl"><input id="hn" data-u="name" maxlength="20" autocomplete="off" aria-label="Ditt namn" placeholder="Ditt namn" value="${esc(ui.name)}"><button data-a="self">Var med</button></div><p>Svarar du i din egen telefon går du med där i stället.</p></fieldset>`}
-<button class="main" data-a="begin" ${P.length<2?'disabled':''}>${P.length<2?'Minst två behöver vara med':`Starta ${LVL[S.lvl][0]} med ${P.length} spelare`}</button><button data-a="shut">Stäng rummet</button>`}</div></div>`},
+<button class="main" data-a="begin" ${P.length<2?'disabled':''}>${P.length<2?'Minst två behöver vara med':`Starta ${LVL[S.lvl][0]} med ${P.length} spelare`}</button><button data-a="shut">Stäng rummet</button>`}</div></div>${ver()}`},
 setup(){const n=pool().length;return `
 <h1>Good evening Europe!</h1>
 <p>Tryck på Spela låt, placera den på din tidslinje och vänd kortet.</p>
@@ -2226,7 +2228,7 @@ ${S.mix=='pop'?'<p>Låtar med minst 25 miljoner spelningar på Spotify (10 miljo
 ${ROOMS?`<button class="main alt" data-a="room" ${busy||!tok?'disabled':''}>${busy?'Skapar rum …':'Spela med egna telefoner'}</button>${tok?'':'<p><b>Anslut Spotify på den här enheten först.</b></p>'}<p>Låtarna spelas från den här enheten, och alla svarar i sin egen telefon. Namnen ovan används inte då.</p>`:''}
 </div></div>
 <details><summary>Så spelar ni</summary><ol><li>Alla börjar med ett öppet kort på sin tidslinje.</li><li>Tryck på Spela låt. En slumpad låt startar i Spotify, men spelet visar inte vilken.</li><li>Öppna inte Spotify under rundan, för där syns titeln.</li><li>Välj var låten hör hemma på tidslinjen och vänd kortet. Rätt plats ger kortet och 1 poäng.</li><li>Resultatet visas i fem sekunder, sedan är det nästa spelares tur. Tryck på Vänta om ni vill prata om låten eller ändra en rättning. Var det fel låt eller version trycker spelledaren på Gör om. Då försvinner poängen och samma spelare får en ny låt.</li>${easy()?'<li>Skriv låt och land innan du väljer plats om du kan. Båda rätt ger en token, även om låten hamnar fel på tidslinjen.</li>':'<li>Skriv det du vet om '+QS()+' innan du väljer plats. Spelet rättar när kortet vänds, och ni kan ändra om något blev fel.</li>'+(wins()?'':'<li>Särskilda placeringar: skriv ”ej final” om låten inte gick vidare, ”diskad” om den blev diskad, ”inställt” för 2020 och ”hemlig” för 1956, då bara vinnaren blev känd.</li>')+''}${easy()?'':'<li>Bara rätt plats på tidslinjen ger poäng. Exakt rätt '+QS()+' ger en halv briljeringspoäng var, även om låten hamnar fel.</li><li>Briljeringspoängen räknas för sig. Har två spelare lika många poäng vinner den som har flest briljeringspoäng. När spelet är slut får den med flest Briljanten, och den med minst får Nul points-priset i tröstpris. Den som har försökt briljera flest gånger blir Snabbast på briljeringsknappen, även om det inte gick så bra.</li><li>Alla '+QN()+' svar rätt ger också en token.</li><li>Briljera: en av de andra får lämna in egna svar innan den som har turen vänder kortet. Sedan är det för sent, och det som inte är inlämnat räknas inte. Rätt ger en halv briljeringspoäng, men bara för det som spelaren missade. Fel kostar en hel briljeringspoäng, och tomma rutor räknas inte. Bara en person per låt får briljera.</li>'}<li>Med en token kan du byta låt innan du vänder kortet. Använda tokens försvinner, resten sparas till senare rundor.</li><li>När någon når målet spelar ni klart varvet, så att alla får lika många försök. Flest poäng vinner.</li></ol></details>
-<details><summary>Bläddra bland korten (visar svaren)</summary><input id="q" placeholder="Sök år, artist, låt eller land" aria-label="Sök bland korten"><p id="hmsg" role="status">${tok?'Tryck på spelknappen för att lyssna.':'Anslut Spotify för att kunna lyssna på låtarna.'}</p><div id="list">${list('')}</div></details>`},
+<details><summary>Bläddra bland korten (visar svaren)</summary><input id="q" placeholder="Sök år, artist, låt eller land" aria-label="Sök bland korten"><p id="hmsg" role="status">${tok?'Tryck på spelknappen för att lyssna.':'Anslut Spotify för att kunna lyssna på låtarna.'}</p><div id="list">${list('')}</div></details>${ver()}`},
 play(){const p=S.pl[S.turn],t=p.t;return score()+`
 <div class="cols${mine()?'':' one'}"><div class="col"><div class="big"><h2>${net&&mine()?'Din tur, '+esc(p.n)+'!':esc(p.n)+' gissar'}</h2>
 <p id="msg" role="status" class="${note?'warn':''}">${esc(note||(busy?'Letar upp en låt …':S.on?!mine()?'Låten spelas. '+p.n+' svarar i sin telefon.':'Låten spelas. Var hör den hemma?':client()?'Väntar på att spelledaren startar låten.':'Ingen ser vilken låt det blir.'))}</p>
@@ -2240,7 +2242,7 @@ ${mine()?`<button class="main" data-a="flip" ${S.pick==null||!net&&S.br&&!S.br.d
 <div class="row">${mine()?`<button data-a="swap" ${!S.on||busy||sent||!(S.pl[S.turn].k>0)?'disabled':''}>Byt låt för 1 token</button>`:''}${client()?'':`<button data-a="miss" ${!S.on||busy?'disabled':''}>Fel version? Byt gratis</button>`}${quitB()}</div></div></div>${net&&me()<0&&client()?'<p>Spelet har redan börjat, så du tittar på. Var du med förut? Lämna rummet och gå med igen med samma namn.</p>':''}`},
 reveal(){const p=S.pl[S.turn],c=by[S.cur];return score()+`
 <div class="cols"><div class="col"><h2 role="status">${esc(p.n)} ${S.hit?'lade rätt! 1 poäng.':'lade fel den här gången.'}</h2>
-<div class="big${S.anim?' flip':''}"><span class="year">${c.y}</span><span class="song">${esc(c.s)}</span><span>${esc(c.a)}</span><div class="facts"><span>Land<b>${c.l}</b></span><span>Placering<b>${ord(c.p)}</b></span></div>${uris[c.id]?`<a class="btn" href="https://open.spotify.com/track/${esc(uris[c.id].split(':')[2])}" target="_blank" rel="noopener">Visa låten i Spotify</a>`:''}</div>
+<div class="big${S.anim?' flip':''}"><span class="year">${c.y}</span><span class="song">${esc(c.s)}</span><span>${esc(c.a)}</span><div class="facts"><span>Land<b>${c.l}</b></span><span>Placering<b>${ord(c.p)}</b></span></div>${fav(c)}${uris[c.id]?`<a class="btn" href="https://open.spotify.com/track/${esc(uris[c.id].split(':')[2])}" target="_blank" rel="noopener">Visa låten i Spotify</a>`:''}</div>
 ${soon()}
 ${!client()?`<div class="redo"><button data-a="redo" ${sent?'disabled':''}>Fel låt eller version? Gör om</button></div>`:''}
 </div><div class="col"><fieldset><legend>${Q().some(f=>said(f[0]))?(easy()?'Så rättades svaren':'Svaren ger briljeringspoäng')+(ctl()?'. Tryck på ett svar för att ändra':''):easy()?`Hade ${esc(p.n)} rätt på låt och land? Båda ger en token`:`Vad mer hade ${esc(p.n)} rätt på? En halv briljeringspoäng var`}</legend><div class="res">${Q().map(([i,x])=>`<button data-a="bon" data-v="${i}" ${ctl()&&!sent?'':'disabled'} aria-pressed="${S.bon.includes(i)}"><span>${x}${said(i)?`<b>${esc(said(i))}</b>`:''}</span><span>${easy()?S.bon.includes(i)?'✓':said(i)?'✗':'':S.bon.includes(i)?'✓ ½ p':said(i)?'✗ 0 p':'0 p'}</span></button>`).join('')}</div></fieldset>
