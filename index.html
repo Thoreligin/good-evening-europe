@@ -2104,7 +2104,7 @@ const cheer=()=>{const b=$('.big');if(!b||CALM)return;const n=S.bon.length*(easy
   burst(x,y,60+lvl*32,330+lvl*80);for(let i=1;i<lvl;i++)setTimeout(()=>{if(S.ph=='reveal')burst(q.left+rnd(.05,.95)*q.width,q.top+rnd(.05,.9)*q.height,35+lvl*9,240+lvl*55)},i*190);
   if(won())setTimeout(()=>{if(S.ph=='reveal'){cannon(true,70);cannon(false,70)}},350)};
 let wasEnd=false;
-const mood=()=>{const e=S.ph=='end';if(e!=wasEnd){wasEnd=e;if(!e)musOff();else if(!client()&&store('mus')!==0)musOn()}if(e&&!party&&!CALM){party=performance.now();nextF=nextK=0;run2()}else if(!e&&party){party=0;bits2=[];acts=[];ball=0}if(e)finale()};
+const mood=()=>{const e=S.ph=='end';if(S.ph=='play'&&!client())getSong();if(e!=wasEnd){wasEnd=e;if(!e)musOff();else if(!client()&&store('mus')!==0)musOn()}if(e&&!party&&!CALM){party=performance.now();nextF=nextK=0;run2()}else if(!e&&party){party=0;bits2=[];acts=[];ball=0}if(e)finale()};
 addEventListener('resize',fit);fit();
 if(!CALM)requestAnimationFrame(function f(n){if(n-lastSky>40){lastSky=n;sky(n/1000)}requestAnimationFrame(f)});
 
@@ -2131,7 +2131,7 @@ const lamps=n=>{const L=Array.from({length:n},(_,i)=>({x:(i+.5)/n,p:rnd(0,7),v:r
 // Emojis som gungar höfterna i takt med varsin saxofon
 const emo={},pic=s=>emo[s]??=(()=>{const c=document.createElement('canvas');c.width=c.height=160;const x=c.getContext('2d');x.font='120px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif';x.textAlign='center';x.textBaseline='middle';x.fillText(s,80,88);return c})();
 const GANG=['😎','🐺','👵','🐔','🦄','🧛','👽','🤖','🦃','🤠'];
-const sax=(n,from=0)=>{const z=Math.min(W/(n+.4),H*.2,170),D=Array.from({length:n},(_,i)=>({e:GANG[(from+i)%GANG.length],i}));act('sax',7000,(t,a)=>{const beat=(mus&&mus.x.state=='running'?Math.max(0,mus.x.currentTime-mus.t0):t)*Math.PI*BPM/60,up=Math.min(1,t/.45,(7-t)/.45),e=up<0?0:1-Math.pow(1-up,3);fxX.globalAlpha=1;
+const sax=(n,from=0)=>{const z=Math.min(W/(n+.4),H*.2,170),D=Array.from({length:n},(_,i)=>({e:GANG[(from+i)%GANG.length],i}));act('sax',7000,(t,a)=>{const beat=(mus&&mus.x.state=='running'?Math.max(0,mus.x.currentTime-mus.t0)%(mus.file||1e9):t)*Math.PI*BPM/60,up=Math.min(1,t/.45,(7-t)/.45),e=up<0?0:1-Math.pow(1-up,3);fxX.globalAlpha=1;
   for(const d of D){const s=Math.sin(beat),hip=s*Math.abs(s),bob=Math.abs(Math.cos(beat)),x=W/2+(d.i-(n-1)/2)*z*1.02,y=H-96+(1-e)*z*2.2;fxX.save();fxX.translate(x+hip*z*.13,y-bob*z*.09);fxX.rotate(hip*.24);fxX.drawImage(pic(d.e),-z*.46,-z*1.12,z*.92,z*.92);fxX.translate(z*.1,-z*.3);fxX.rotate(-.12+hip*.3);fxX.drawImage(pic('🎷'),-z*.36,-z*.36,z*.72,z*.72);fxX.restore();if(Math.random()<.012)spark(x+z*.3,y-z*.7,rnd(-40,60),rnd(-160,-80),one([1,3,5]),rnd(6,12),1.3,{f:0,d:.8})}})};
 const name=()=>{const c=champs();return c[(S.boom||0)%c.length].n.toUpperCase().slice(0,12)};
 const SHOW=[()=>shape('star'),()=>lamps(3),()=>sax(1),()=>shape('heart'),()=>words('12'),()=>shape('spiral'),()=>sax(3,1),()=>shape('ring'),()=>{lamps(4);shape('smile')},()=>words('♫'),()=>sax(2,4),()=>['star','heart'].forEach((k,i)=>shape(k,W*(.3+.4*i),H*.3,Math.min(W,H)*.2)),
@@ -2182,12 +2182,15 @@ const bar=(b,t,k,i,u)=>{const S1=n=>t+n*STEP,c=i%4;
   if(i==7){for(let n=8;n<16;n++)hiss(b,S1(n),.08,.08+n*.012,1800,'bandpass')}};
 // Vilken takt kommer härnäst? Diskokulan ger tonartshöjning
 const plan=(q,big)=>{if(q.end)return null;if(q.n<2)return['intro',q.n++,0];if(big&&!q.f){q.f=1;q.n=2}const n=q.n++-2;if(n>=(q.f?32:96)){q.end=1;return['slut',0,q.f?3:0]}return[q.f?'final':n%16<8?'hook':'sax',n%8,q.f?n<16?2:3:0]};
-let mus=null;
+let mus=null,song=null;
+const getSong=()=>song??=fetch('vinnarlat.mp3').then(q=>q.ok?q.arrayBuffer():null).catch(()=>{song=null;return null});
 const musTxt=()=>mus&&mus.x.state=='running'&&!mus.q.end?'Stäng av musiken':'Spela vinnarmusiken',musBtn=()=>{const b=$('[data-a=mus]');if(b)b.textContent=musTxt()};
 const musOff=()=>{const m=mus;if(!m)return;mus=null;clearInterval(m.i);const t=m.x.currentTime;m.b.m.gain.setValueAtTime(m.b.m.gain.value,t);m.b.m.gain.linearRampToValueAtTime(0,t+.35);setTimeout(()=>{m.x.close().catch(()=>{});try{navigator.audioSession.type='auto'}catch{}},500);musBtn()};
 const musOn=()=>{if(mus)return;const K=window.AudioContext||window.webkitAudioContext;if(!K)return;try{navigator.audioSession.type='playback'}catch{}let x;try{x=new K()}catch{return}const m=mus={x,b:band(x),q:{n:0},t0:x.currentTime+.6};m.at=m.t0;
   const go=()=>{if(m!=mus)return;if(m.at<x.currentTime)m.at=x.currentTime+.05;while(!m.q.end&&m.at<x.currentTime+(document.hidden?2:.3)){const p=plan(m.q,(S.boom||0)>=LAST);if(p)bar(m.b,m.at,...p);m.at+=BAR}if(m.q.end&&x.currentTime>m.at+1.5)musOff()};
-  m.i=setInterval(go,90);x.onstatechange=musBtn;x.resume?.().catch?.(()=>{});go();setTimeout(musBtn,300)};
+  const own=()=>{if(m!=mus)return;m.t0=m.at=x.currentTime+.1;m.i=setInterval(go,90);go()};
+  x.onstatechange=musBtn;x.resume?.().catch?.(()=>{});setTimeout(musBtn,300);
+  Promise.race([getSong(),new Promise(q=>setTimeout(q,5000))]).then(async d=>{if(!d)return own();const u=await new Promise((ok,no)=>x.decodeAudioData(d.slice(0),ok,no));if(m!=mus)return;const s=x.createBufferSource(),v=x.createGain();s.buffer=u;s.loop=true;v.gain.value=1.25;s.connect(v);v.connect(m.b.m);s.start();m.t0=x.currentTime;m.file=u.duration}).catch(own)};
 for(const e of['pointerup','click'])document.addEventListener(e,()=>{if(mus&&mus.x.state!='running')mus.x.resume().catch(()=>{})});
 
 const ic=d=>`<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="margin-right:6px"><path fill="currentColor" d="${d}"/></svg>`;
@@ -2286,7 +2289,7 @@ let taps=0,tapT=0;
 document.addEventListener('pointerdown',e=>{if(!canTap()||e.target.closest?.('button,a,input'))return;burst(e.clientX,e.clientY,45,420);if(!client())return boom(1);taps++;
   if(!tapT)tapT=setTimeout(()=>{const n=taps;taps=tapT=0;if(client())send(ref('/in'),'POST',{j:JSON.stringify({a:'boom',id:myId,n})}).catch(()=>{})},300)});
 document.addEventListener('copy',e=>{if(!e.target.closest?.('input,code'))e.preventDefault()});
-const VERSION='Version 40, 31 december 2026',ver=()=>`<p class="ver">${VERSION}</p>`;
+const VERSION='Version 42, 31 december 2026',ver=()=>`<p class="ver">${VERSION}</p>`;
 const V={
 join(){return `<h1>Good evening Europe!</h1><div class="ask"><b>Gå med i ett spel</b>${note?`<p id="msg" class="warn" role="status">${esc(note)}</p>`:''}${joinBox()}<p>Du behöver inte Spotify. Låtarna spelas hos spelledaren.</p></div><button data-a="home">Till startsidan</button>${ver()}`},
 lobby(){const G=client(),P=S.ppl||[];return `<h1>${G?'Du är med!':'Bjud in de andra'}</h1>
